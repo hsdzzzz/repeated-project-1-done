@@ -1,0 +1,740 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "\u7d22\u5c3cFX3\u5168\u753b\u5e45\u7535\u5f71\u6444\u5f71\u673a",
+      "file_type": "concept",
+      "source_file": "\u7d22\u5c3cFX3\u89c4\u683c\u8be6\u89e3",
+      "domain": "\u5f71\u89c6",
+      "community": 0,
+      "norm_label": "\u7d22\u5c3cfx3\u5168\u753b\u5e45\u7535\u5f71\u6444\u5f71\u673a",
+      "attrs": {
+        "\u91cd\u91cf": "\u7ea6715g",
+        "\u97f3\u9891": "\u5185\u7f6e\u53cc\u58f0\u9053\uff0c4\u58f0\u9053XLR\u624b\u67c4",
+        "\u5b58\u50a8": "\u53cc\u5361\u69fdCFexpress Type A/SD"
+      },
+      "id": "sony_fx3"
+    },
+    {
+      "label": "Exmor R CMOS\u80cc\u7167\u5f0f\u5f71\u50cf\u4f20\u611f\u5668",
+      "file_type": "concept",
+      "source_file": "\u7d22\u5c3cFX3\u89c4\u683c\u8be6\u89e3",
+      "domain": "\u5f71\u89c6",
+      "community": 0,
+      "norm_label": "exmor r cmos\u80cc\u7167\u5f0f\u5f71\u50cf\u4f20\u611f\u5668",
+      "attrs": {
+        "\u5c3a\u5bf8": "35mm\u5168\u753b\u5e45",
+        "\u6709\u6548\u50cf\u7d20": "\u7ea61020\u4e07(\u89c6\u9891)"
+      },
+      "id": "exmor_r_cmos_sensor"
+    },
+    {
+      "label": "BIONZ XR\u5904\u7406\u5668",
+      "file_type": "concept",
+      "source_file": "\u7d22\u5c3cFX3\u89c4\u683c\u8be6\u89e3",
+      "domain": "\u5f71\u89c6",
+      "community": 0,
+      "norm_label": "bionz xr\u5904\u7406\u5668",
+      "attrs": {},
+      "id": "bionz_xr"
+    },
+    {
+      "label": "S-Cinetone\u8272\u5f69\u914d\u7f6e",
+      "file_type": "concept",
+      "source_file": "\u7d22\u5c3cFX3\u89c4\u683c\u8be6\u89e3",
+      "domain": "\u5f71\u89c6",
+      "community": 0,
+      "norm_label": "s-cinetone\u8272\u5f69\u914d\u7f6e",
+      "attrs": {
+        "\u52a8\u6001\u8303\u56f4": "15+\u7ea7"
+      },
+      "id": "s_cinetone"
+    },
+    {
+      "label": "E\u5361\u53e3",
+      "file_type": "concept",
+      "source_file": "\u7d22\u5c3cFX3\u89c4\u683c\u8be6\u89e3",
+      "domain": "\u5f71\u89c6",
+      "community": 0,
+      "norm_label": "e\u5361\u53e3",
+      "attrs": {},
+      "id": "e_mount"
+    },
+    {
+      "label": "HDMI Type-A\u63a5\u53e3",
+      "file_type": "concept",
+      "source_file": "\u7d22\u5c3cFX3\u89c4\u683c\u8be6\u89e3",
+      "domain": "\u5f71\u89c6",
+      "community": 6,
+      "norm_label": "hdmi type-a\u63a5\u53e3",
+      "attrs": {},
+      "id": "hdmi_type_a"
+    },
+    {
+      "label": "USB-C\u63a5\u53e3",
+      "file_type": "concept",
+      "source_file": "\u7d22\u5c3cFX3\u89c4\u683c\u8be6\u89e3",
+      "domain": "\u5f71\u89c6",
+      "community": 6,
+      "norm_label": "usb-c\u63a5\u53e3",
+      "attrs": {},
+      "id": "usb_c"
+    },
+    {
+      "label": "CFexpress Type A/SD\u5361\u69fd",
+      "file_type": "concept",
+      "source_file": "\u7d22\u5c3cFX3\u89c4\u683c\u8be6\u89e3",
+      "domain": "\u5f71\u89c6",
+      "community": 0,
+      "norm_label": "cfexpress type a/sd\u5361\u69fd",
+      "attrs": {},
+      "id": "cfexpress_type_a"
+    },
+    {
+      "label": "XLR\u97f3\u9891\u624b\u67c4",
+      "file_type": "concept",
+      "source_file": "\u7d22\u5c3cFX3\u89c4\u683c\u8be6\u89e3",
+      "domain": "\u5f71\u89c6",
+      "community": 4,
+      "norm_label": "xlr\u97f3\u9891\u624b\u67c4",
+      "attrs": {
+        "\u58f0\u9053": "4\u58f0\u9053"
+      },
+      "id": "xlr_handle"
+    },
+    {
+      "label": "SRT\u5b89\u5168\u53ef\u9760\u4f20\u8f93\u534f\u8bae",
+      "file_type": "concept",
+      "source_file": "SRT\u534f\u8bae\u6587\u6863",
+      "domain": "\u7f51\u7edc",
+      "community": 3,
+      "norm_label": "srt\u5b89\u5168\u53ef\u9760\u4f20\u8f93\u534f\u8bae",
+      "attrs": {
+        "\u5f00\u53d1\u8005": "Haivision",
+        "\u8bb8\u53ef": "MPL 2.0",
+        "\u4f20\u8f93\u5c42": "UDP"
+      },
+      "id": "srt"
+    },
+    {
+      "label": "NDI\u7f51\u7edc\u8bbe\u5907\u63a5\u53e3\u534f\u8bae",
+      "file_type": "concept",
+      "source_file": "NDI\u534f\u8bae\u6587\u6863",
+      "domain": "\u7f51\u7edc",
+      "community": 2,
+      "norm_label": "ndi\u7f51\u7edc\u8bbe\u5907\u63a5\u53e3\u534f\u8bae",
+      "attrs": {
+        "\u5f00\u53d1\u8005": "NewTek/Vizrt",
+        "\u7c7b\u578b": "IP\u89c6\u9891\u97f3\u9891\u4f20\u8f93\u5f00\u653e\u6807\u51c6"
+      },
+      "id": "ndi"
+    },
+    {
+      "label": "NDI High Bandwidth",
+      "file_type": "concept",
+      "source_file": "NDI\u534f\u8bae\u6587\u6863",
+      "domain": "\u7f51\u7edc",
+      "community": 2,
+      "norm_label": "ndi high bandwidth",
+      "attrs": {
+        "\u538b\u7f29": "SpeedHQ\u8f7b\u538b",
+        "\u5e26\u5bbd": "~150Mbps/1080p60"
+      },
+      "id": "ndi_high_bandwidth"
+    },
+    {
+      "label": "NDI|HX",
+      "file_type": "concept",
+      "source_file": "NDI\u534f\u8bae\u6587\u6863",
+      "domain": "\u7f51\u7edc",
+      "community": 2,
+      "norm_label": "ndi|hx",
+      "attrs": {
+        "\u538b\u7f29": "H.264/H.265",
+        "\u5e26\u5bbd": "~15Mbps"
+      },
+      "id": "ndi_hx"
+    },
+    {
+      "label": "NDI|HX2",
+      "file_type": "concept",
+      "source_file": "NDI\u534f\u8bae\u6587\u6863",
+      "domain": "\u7f51\u7edc",
+      "community": 2,
+      "norm_label": "ndi|hx2",
+      "attrs": {
+        "\u6539\u8fdb": "\u538b\u7f29\u6548\u7387\u63d0\u5347"
+      },
+      "id": "ndi_hx2"
+    },
+    {
+      "label": "NDI|HX3",
+      "file_type": "concept",
+      "source_file": "NDI\u534f\u8bae\u6587\u6863",
+      "domain": "\u7f51\u7edc",
+      "community": 2,
+      "norm_label": "ndi|hx3",
+      "attrs": {
+        "\u7279\u6027": "\u66f4\u9ad8\u8d28\u91cf\u538b\u7f29",
+        "\u7248\u672c": "\u6700\u65b0"
+      },
+      "id": "ndi_hx3"
+    },
+    {
+      "label": "SRT Caller\u6a21\u5f0f",
+      "file_type": "concept",
+      "source_file": "SRT\u534f\u8bae\u6587\u6863",
+      "domain": "\u7f51\u7edc",
+      "community": 3,
+      "norm_label": "srt caller\u6a21\u5f0f",
+      "attrs": {
+        "\u63cf\u8ff0": "\u4e3b\u52a8\u63a8\u6d41"
+      },
+      "id": "srt_caller"
+    },
+    {
+      "label": "SRT Listener\u6a21\u5f0f",
+      "file_type": "concept",
+      "source_file": "SRT\u534f\u8bae\u6587\u6863",
+      "domain": "\u7f51\u7edc",
+      "community": 3,
+      "norm_label": "srt listener\u6a21\u5f0f",
+      "attrs": {
+        "\u63cf\u8ff0": "\u76d1\u542c\u6536\u6d41"
+      },
+      "id": "srt_listener"
+    },
+    {
+      "label": "SRT Rendezvous\u6a21\u5f0f",
+      "file_type": "concept",
+      "source_file": "SRT\u534f\u8bae\u6587\u6863",
+      "domain": "\u7f51\u7edc",
+      "community": 3,
+      "norm_label": "srt rendezvous\u6a21\u5f0f",
+      "attrs": {
+        "\u63cf\u8ff0": "NAT\u7a7f\u900f\u53cc\u5411\u6a21\u5f0f"
+      },
+      "id": "srt_rendezvous"
+    },
+    {
+      "label": "FFmpeg 8.1\u5f00\u53d1\u6846\u67b6",
+      "file_type": "concept",
+      "source_file": "FFmpeg\u6587\u6863",
+      "domain": "\u7f51\u7edc",
+      "community": 1,
+      "norm_label": "ffmpeg 8.1\u5f00\u53d1\u6846\u67b6",
+      "attrs": {
+        "\u7248\u672c": "8.1",
+        "\u53d1\u5e03": "2026-03"
+      },
+      "id": "ffmpeg"
+    },
+    {
+      "label": "GStreamer 1.28\u6846\u67b6",
+      "file_type": "concept",
+      "source_file": "GStreamer\u6587\u6863",
+      "domain": "\u7f51\u7edc",
+      "community": 1,
+      "norm_label": "gstreamer 1.28\u6846\u67b6",
+      "attrs": {
+        "\u7248\u672c": "1.28"
+      },
+      "id": "gstreamer"
+    },
+    {
+      "label": "TriCaster\u5bfc\u64ad\u53f0",
+      "file_type": "concept",
+      "source_file": "NDI\u534f\u8bae\u6587\u6863",
+      "domain": "\u7f51\u7edc",
+      "community": 2,
+      "norm_label": "tricaster\u5bfc\u64ad\u53f0",
+      "attrs": {},
+      "id": "tricaster"
+    },
+    {
+      "label": "vMix\u5bfc\u64ad\u8f6f\u4ef6",
+      "file_type": "concept",
+      "source_file": "NDI\u534f\u8bae\u6587\u6863",
+      "domain": "\u7f51\u7edc",
+      "community": 0,
+      "norm_label": "vmix\u5bfc\u64ad\u8f6f\u4ef6",
+      "attrs": {},
+      "id": "vmix"
+    },
+    {
+      "label": "OBS\u5de5\u4f5c\u5ba4",
+      "file_type": "concept",
+      "source_file": "NDI\u534f\u8bae\u6587\u6863",
+      "domain": "\u7f51\u7edc",
+      "community": 0,
+      "norm_label": "obs\u5de5\u4f5c\u5ba4",
+      "attrs": {
+        "\u63d2\u4ef6": "NDI\u63d2\u4ef6"
+      },
+      "id": "obs"
+    },
+    {
+      "label": "GY/T 425-2025\u5e7f\u64ad\u7ea7\u8d85\u9ad8\u6e05\u6444\u50cf\u673a\u6807\u51c6",
+      "file_type": "concept",
+      "source_file": "GY/T\u6807\u51c6\u6587\u6863",
+      "domain": "\u5f71\u89c6",
+      "community": 5,
+      "norm_label": "gy/t 425-2025\u5e7f\u64ad\u7ea7\u8d85\u9ad8\u6e05\u6444\u50cf\u673a\u6807\u51c6",
+      "attrs": {
+        "\u5206\u8fa8\u7387": "4K/8K",
+        "\u91cf\u5316": "\u226510bit",
+        "\u5e27\u7387": "50/59.94/60fps"
+      },
+      "id": "gy_t_425"
+    },
+    {
+      "label": "GY/T 373-2023\u9ad8\u6027\u80fd\u4f20\u58f0\u5668\u6807\u51c6",
+      "file_type": "concept",
+      "source_file": "GY/T\u6807\u51c6\u6587\u6863",
+      "domain": "\u5f71\u89c6",
+      "community": 4,
+      "norm_label": "gy/t 373-2023\u9ad8\u6027\u80fd\u4f20\u58f0\u5668\u6807\u51c6",
+      "attrs": {
+        "\u52a8\u6001\u8303\u56f4": "\u2265110dB",
+        "\u7b49\u6548\u566a\u58f0": "\u226410dB-A"
+      },
+      "id": "gy_t_373"
+    },
+    {
+      "label": "AVS2 4K\u7f16\u7801\u5668\u6807\u51c6",
+      "file_type": "concept",
+      "source_file": "GY/T\u6807\u51c6\u6587\u6863",
+      "domain": "\u5f71\u89c6",
+      "community": 5,
+      "norm_label": "avs2 4k\u7f16\u7801\u5668\u6807\u51c6",
+      "attrs": {
+        "\u6807\u51c6\u53f7": "GY/T 322-2019"
+      },
+      "id": "avs2"
+    },
+    {
+      "label": "SDI\u63a5\u53e3",
+      "file_type": "concept",
+      "source_file": "GY/T\u6807\u51c6\u6587\u6863",
+      "domain": "\u5f71\u89c6",
+      "community": 5,
+      "norm_label": "sdi\u63a5\u53e3",
+      "attrs": {
+        "\u89c4\u683c": "3G/6G/12G"
+      },
+      "id": "sdi_interface"
+    },
+    {
+      "label": "AES/EBU\u6570\u5b57\u97f3\u9891\u6807\u51c6",
+      "file_type": "concept",
+      "source_file": "GY/T\u6807\u51c6\u6587\u6863",
+      "domain": "\u5f71\u89c6",
+      "community": 4,
+      "norm_label": "aes/ebu\u6570\u5b57\u97f3\u9891\u6807\u51c6",
+      "attrs": {},
+      "id": "aes_ebu"
+    },
+    {
+      "label": "\u7f16\u7801\u5668\u8bbe\u5907",
+      "file_type": "concept",
+      "source_file": "SRT\u534f\u8bae\u6587\u6863",
+      "domain": "\u7f51\u7edc",
+      "community": 6,
+      "norm_label": "\u7f16\u7801\u5668\u8bbe\u5907",
+      "attrs": {},
+      "id": "encoder"
+    },
+    {
+      "label": "\u89e3\u7801\u5668\u8bbe\u5907",
+      "file_type": "concept",
+      "source_file": "SRT\u534f\u8bae\u6587\u6863",
+      "domain": "\u7f51\u7edc",
+      "community": 7,
+      "norm_label": "\u89e3\u7801\u5668\u8bbe\u5907",
+      "attrs": {},
+      "id": "decoder"
+    },
+    {
+      "label": "VLC\u64ad\u653e\u5668",
+      "file_type": "concept",
+      "source_file": "SRT\u534f\u8bae\u6587\u6863",
+      "domain": "\u7f51\u7edc",
+      "community": 3,
+      "norm_label": "vlc\u64ad\u653e\u5668",
+      "attrs": {},
+      "id": "vlc"
+    },
+    {
+      "label": "Wireshark\u7f51\u7edc\u534f\u8bae\u5206\u6790\u5668",
+      "file_type": "concept",
+      "source_file": "SRT\u534f\u8bae\u6587\u6863",
+      "domain": "\u7f51\u7edc",
+      "community": 3,
+      "norm_label": "wireshark\u7f51\u7edc\u534f\u8bae\u5206\u6790\u5668",
+      "attrs": {},
+      "id": "wireshark"
+    },
+    {
+      "label": "libavcodec\u7f16\u89e3\u7801\u5e93",
+      "file_type": "concept",
+      "source_file": "FFmpeg\u6587\u6863",
+      "domain": "\u7f51\u7edc",
+      "community": 1,
+      "norm_label": "libavcodec\u7f16\u89e3\u7801\u5e93",
+      "attrs": {
+        "\u7f16\u89e3\u7801\u5668\u6570\u91cf": "500+"
+      },
+      "id": "libavcodec"
+    },
+    {
+      "label": "libavformat\u5c01\u88c5\u5e93",
+      "file_type": "concept",
+      "source_file": "FFmpeg\u6587\u6863",
+      "domain": "\u7f51\u7edc",
+      "community": 1,
+      "norm_label": "libavformat\u5c01\u88c5\u5e93",
+      "attrs": {},
+      "id": "libavformat"
+    },
+    {
+      "label": "GStreamer Element\u5143\u7d20",
+      "file_type": "concept",
+      "source_file": "GStreamer\u6587\u6863",
+      "domain": "\u7f51\u7edc",
+      "community": 1,
+      "norm_label": "gstreamer element\u5143\u7d20",
+      "attrs": {},
+      "id": "element"
+    },
+    {
+      "label": "GStreamer Pipeline\u6d41\u6c34\u7ebf",
+      "file_type": "concept",
+      "source_file": "GStreamer\u6587\u6863",
+      "domain": "\u7f51\u7edc",
+      "community": 1,
+      "norm_label": "gstreamer pipeline\u6d41\u6c34\u7ebf",
+      "attrs": {},
+      "id": "pipeline"
+    }
+  ],
+  "links": [
+    {
+      "relation": "\u642d\u8f7d",
+      "weight": 1,
+      "source": "sony_fx3",
+      "target": "exmor_r_cmos_sensor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u642d\u8f7d",
+      "weight": 1,
+      "source": "sony_fx3",
+      "target": "bionz_xr",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u652f\u6301",
+      "weight": 1,
+      "source": "sony_fx3",
+      "target": "s_cinetone",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u517c\u5bb9",
+      "weight": 1,
+      "source": "sony_fx3",
+      "target": "e_mount",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u914d\u5907",
+      "weight": 1,
+      "source": "sony_fx3",
+      "target": "hdmi_type_a",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u914d\u5907",
+      "weight": 1,
+      "source": "sony_fx3",
+      "target": "usb_c",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u914d\u5907",
+      "weight": 1,
+      "source": "sony_fx3",
+      "target": "cfexpress_type_a",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u914d\u5907",
+      "weight": 1,
+      "source": "sony_fx3",
+      "target": "xlr_handle",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u517c\u5bb9",
+      "weight": 1,
+      "source": "sony_fx3",
+      "target": "tricaster",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u517c\u5bb9",
+      "weight": 1,
+      "source": "sony_fx3",
+      "target": "vmix",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u517c\u5bb9",
+      "weight": 1,
+      "source": "sony_fx3",
+      "target": "obs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u901a\u8fc7HDMI\u8f93\u51fa\u53ef\u63a5NDI",
+      "weight": 1,
+      "source": "sony_fx3",
+      "target": "ndi",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u901a\u8fc7HDMI\u8f93\u51fa\u53ef\u63a5SRT\u7f16\u7801\u5668",
+      "weight": 1,
+      "source": "sony_fx3",
+      "target": "srt",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u8f93\u51fa\u5230",
+      "weight": 1,
+      "source": "hdmi_type_a",
+      "target": "encoder",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u8f93\u51fa\u5230NDI\u7f16\u7801\u5668",
+      "weight": 1,
+      "source": "hdmi_type_a",
+      "target": "ndi",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u53ef\u63a5\u5916\u90e8\u5f55\u673a",
+      "weight": 1,
+      "source": "usb_c",
+      "target": "encoder",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "XLR\u6a21\u62df\u8f93\u51fa",
+      "weight": 1,
+      "source": "gy_t_373",
+      "target": "xlr_handle",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u5305\u542b\u6a21\u5f0f",
+      "weight": 1,
+      "source": "srt",
+      "target": "srt_caller",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u5305\u542b\u6a21\u5f0f",
+      "weight": 1,
+      "source": "srt",
+      "target": "srt_listener",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u5305\u542b\u6a21\u5f0f",
+      "weight": 1,
+      "source": "srt",
+      "target": "srt_rendezvous",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u5bf9\u6bd4\uff1aNDI\u9002\u5408\u5c40\u57df\u7f51\uff0cSRT\u9002\u5408\u516c\u7f51\uff0c\u53ef\u7ea7\u8054\u4f7f\u7528",
+      "weight": 1,
+      "source": "ndi",
+      "target": "srt",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u652f\u6301\u4ece\u6444\u5f71\u673aHDMI/SDI\u8f93\u51fa\u5230\u7f16\u7801\u5668\u518d\u8d70SRT",
+      "weight": 1,
+      "source": "srt",
+      "target": "encoder",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u652f\u6301SRT\u534f\u8bae\u8f93\u51fa",
+      "weight": 1,
+      "source": "ffmpeg",
+      "target": "srt",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u901a\u8fc7srtsrc/srtsink\u53d1\u9001",
+      "weight": 1,
+      "source": "gstreamer",
+      "target": "srt",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u652f\u6301",
+      "weight": 1,
+      "source": "srt",
+      "target": "vlc",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u6709Wireshark\u63d2\u4ef6",
+      "weight": 1,
+      "source": "srt",
+      "target": "wireshark",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u5305\u542b\u7248\u672c",
+      "weight": 1,
+      "source": "ndi",
+      "target": "ndi_high_bandwidth",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u5305\u542b\u7248\u672c",
+      "weight": 1,
+      "source": "ndi",
+      "target": "ndi_hx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u5305\u542b\u7248\u672c",
+      "weight": 1,
+      "source": "ndi",
+      "target": "ndi_hx2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u5305\u542b\u7248\u672c",
+      "weight": 1,
+      "source": "ndi",
+      "target": "ndi_hx3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u901a\u8fc7\u7f16\u7801\u5668\u8f6c\u6362HDMI/SDI",
+      "weight": 1,
+      "source": "ndi",
+      "target": "encoder",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u652f\u6301",
+      "weight": 1,
+      "source": "ndi",
+      "target": "tricaster",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u652f\u6301",
+      "weight": 1,
+      "source": "ndi",
+      "target": "vmix",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u652f\u6301\u901a\u8fc7NDI\u63d2\u4ef6",
+      "weight": 1,
+      "source": "ndi",
+      "target": "obs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u652f\u6301IP\u63a5\u53e3NDI",
+      "weight": 1,
+      "source": "gy_t_425",
+      "target": "ndi",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u901a\u8fc7NDI\u63d2\u4ef6\u652f\u6301\u8f93\u5165\u8f93\u51fa",
+      "weight": 1,
+      "source": "ffmpeg",
+      "target": "ndi",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u901a\u8fc7ndisrc/ndisink\u6536\u53d1",
+      "weight": 1,
+      "source": "gstreamer",
+      "target": "ndi",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u5305\u542b",
+      "weight": 1,
+      "source": "ffmpeg",
+      "target": "libavcodec",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u5305\u542b",
+      "weight": 1,
+      "source": "ffmpeg",
+      "target": "libavformat",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u4e92\u8865\uff1aGStreamer\u505a\u6d41\u63a5\u6536\u5904\u7406\uff0cFFmpeg\u505a\u8f6c\u7801\u5c01\u88c5",
+      "weight": 1,
+      "source": "gstreamer",
+      "target": "ffmpeg",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u6838\u5fc3\u6982\u5ff5",
+      "weight": 1,
+      "source": "gstreamer",
+      "target": "element",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u6838\u5fc3\u67b6\u6784",
+      "weight": 1,
+      "source": "gstreamer",
+      "target": "pipeline",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u63a5\u53e3\u8981\u6c42",
+      "weight": 1,
+      "source": "gy_t_425",
+      "target": "sdi_interface",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "SDI\u8f93\u51fa\u53ef\u76f4\u63a5\u63a5\u7f16\u7801\u5668",
+      "weight": 1,
+      "source": "gy_t_425",
+      "target": "avs2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "\u8f93\u51fa\u9700\u6ee1\u8db3AES/EBU\u6570\u5b57\u6807\u51c6",
+      "weight": 1,
+      "source": "gy_t_373",
+      "target": "aes_ebu",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": []
+}

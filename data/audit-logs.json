@@ -1,0 +1,138 @@
+[
+  {
+    "id": "1778319288995",
+    "action": "create",
+    "entity_type": "device",
+    "entity_id": 1778319288992,
+    "changes": {
+      "device": {
+        "id": 1778319288992,
+        "name": "API测试设备",
+        "type": "测试类",
+        "description": "通过HTTP API创建",
+        "specifications": "",
+        "quantity": 1,
+        "status": "可用",
+        "nature": "temporary",
+        "inputInterfaces": [],
+        "outputInterfaces": [],
+        "riskLevel": "low",
+        "lastCheckDate": null,
+        "nextCheckDate": null,
+        "usageCount": 0,
+        "faultHistory": [],
+        "softwareList": [],
+        "created_at": "2026-05-09T09:34:48.992Z",
+        "updated_at": "2026-05-09T09:34:48.992Z"
+      }
+    },
+    "timestamp": "2026-05-09T09:34:48.995Z"
+  },
+  {
+    "id": "1778318468856",
+    "action": "delete",
+    "entity_type": "device",
+    "entity_id": "1778318459179",
+    "changes": {
+      "device": {
+        "id": 1778318459179,
+        "name": "测试设备_已修改",
+        "type": "测试类",
+        "description": "测试",
+        "specifications": "",
+        "quantity": 1,
+        "status": "可用",
+        "nature": "temporary",
+        "inputInterfaces": [],
+        "outputInterfaces": [],
+        "riskLevel": "low",
+        "lastCheckDate": null,
+        "nextCheckDate": null,
+        "usageCount": 0,
+        "faultHistory": [],
+        "softwareList": [],
+        "created_at": "2026-05-09T09:20:59.179Z",
+        "updated_at": "2026-05-09T09:21:08.648Z"
+      }
+    },
+    "timestamp": "2026-05-09T09:21:08.856Z"
+  },
+  {
+    "id": "1778318468651",
+    "action": "update",
+    "entity_type": "device",
+    "entity_id": 1778318459179,
+    "changes": {
+      "old": {
+        "id": 1778318459179,
+        "name": "测试设备",
+        "type": "测试类",
+        "description": "测试",
+        "specifications": "",
+        "quantity": 1,
+        "status": "可用",
+        "nature": "temporary",
+        "inputInterfaces": [],
+        "outputInterfaces": [],
+        "riskLevel": "low",
+        "lastCheckDate": null,
+        "nextCheckDate": null,
+        "usageCount": 0,
+        "faultHistory": [],
+        "softwareList": [],
+        "created_at": "2026-05-09T09:20:59.179Z",
+        "updated_at": "2026-05-09T09:20:59.179Z"
+      },
+      "new": {
+        "id": 1778318459179,
+        "name": "测试设备_已修改",
+        "type": "测试类",
+        "description": "测试",
+        "specifications": "",
+        "quantity": 1,
+        "status": "可用",
+        "nature": "temporary",
+        "inputInterfaces": [],
+        "outputInterfaces": [],
+        "riskLevel": "low",
+        "lastCheckDate": null,
+        "nextCheckDate": null,
+        "usageCount": 0,
+        "faultHistory": [],
+        "softwareList": [],
+        "created_at": "2026-05-09T09:20:59.179Z",
+        "updated_at": "2026-05-09T09:21:08.648Z"
+      }
+    },
+    "timestamp": "2026-05-09T09:21:08.651Z"
+  },
+  {
+    "id": "1778318459186",
+    "action": "create",
+    "entity_type": "device",
+    "entity_id": 1778318459179,
+    "changes": {
+      "device": {
+        "id": 1778318459179,
+        "name": "测试设备",
+        "type": "测试类",
+        "description": "测试",
+        "specifications": "",
+        "quantity": 1,
+        "status": "可用",
+        "nature": "temporary",
+        "inputInterfaces": [],
+        "outputInterfaces": [],
+        "riskLevel": "low",
+        "lastCheckDate": null,
+        "nextCheckDate": null,
+        "usageCount": 0,
+        "faultHistory": [],
+        "softwareList": [],
+        "created_at": "2026-05-09T09:20:59.179Z",
+        "updated_at": "2026-05-09T09:20:59.179Z"
+      }
+    },
+    "timestamp": "2026-05-09T09:20:59.186Z"
+  }
+]

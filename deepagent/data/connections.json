@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "sourceDeviceId": 1774505962327,
+    "sourceDeviceName": "舒尔麦克风tx发送",
+    "sourceInterfaceId": "iface-1774506047352",
+    "sourceInterfaceName": "XLR OUT",
+    "targetDeviceId": 1774506109638,
+    "targetDeviceName": "舒尔接收器RX",
+    "targetInterfaceId": "iface-1774505842065",
+    "targetInterfaceName": "XLR IN",
+    "linkageId": 1,
+    "createdAt": "2026-04-29T06:00:00Z",
+    "updatedAt": "2026-04-29T06:00:00Z"
+  },
+  {
+    "id": 2,
+    "sourceDeviceId": 1,
+    "sourceDeviceName": "bmd导播台",
+    "sourceInterfaceId": "iface-test-1",
+    "sourceInterfaceName": "SDI OUT 1",
+    "targetDeviceId": 4,
+    "targetDeviceName": "tf调音台",
+    "targetInterfaceId": "iface-test-2",
+    "targetInterfaceName": "XLR IN 1",
+    "linkageId": 1,
+    "createdAt": "2026-04-29T06:33:50.596Z",
+    "updatedAt": "2026-04-29T06:33:50.596Z"
+  }
+]

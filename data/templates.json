@@ -1,0 +1,1692 @@
+[
+  {
+    "id": 1772597430387,
+    "name": "2026.3.4六层剪辑室老李直播",
+    "nodes": [
+      {
+        "id": "1772519061543",
+        "name": "索尼摄像机",
+        "type": "视觉类",
+        "position": {
+          "x": 27,
+          "y": 211
+        },
+        "ports": [
+          "HDMI输出"
+        ]
+      },
+      {
+        "id": "1772523747615",
+        "name": "boya一拖四麦克风",
+        "type": "声音类",
+        "position": {
+          "x": 310,
+          "y": 50
+        },
+        "ports": [
+          "3.5mm音频输出"
+        ]
+      },
+      {
+        "id": "1772523109594",
+        "name": "美乐维采集卡1",
+        "type": "计算类",
+        "position": {
+          "x": 345,
+          "y": 316
+        },
+        "ports": [
+          "HDMI输入",
+          "USB输出"
+        ]
+      },
+      {
+        "id": "1772530428492",
+        "name": "美乐维采集卡2",
+        "type": "计算类",
+        "position": {
+          "x": 900,
+          "y": 207
+        },
+        "ports": [
+          "HDMI输入",
+          "USB输出",
+          "HDMI环出"
+        ]
+      },
+      {
+        "id": "ppt_pc",
+        "name": "PPT电脑",
+        "type": "计算类",
+        "position": {
+          "x": 570,
+          "y": 50
+        },
+        "ports": [
+          "HDMI输出"
+        ]
+      },
+      {
+        "id": "1772523611140",
+        "name": "直播电脑",
+        "type": "计算类",
+        "position": {
+          "x": 791,
+          "y": 353
+        },
+        "ports": [
+          "USB输入1",
+          "USB输入2",
+          "3.5mm音频输入",
+          "RTMP推流输出"
+        ]
+      },
+      {
+        "id": "1772523713224",
+        "name": "小米电视",
+        "type": "视觉类",
+        "position": {
+          "x": 961,
+          "y": 74
+        },
+        "ports": [
+          "HDMI输入"
+        ]
+      },
+      {
+        "id": "live_platform",
+        "name": "直播平台/CDN",
+        "type": "输出类",
+        "position": {
+          "x": 645,
+          "y": 502
+        },
+        "ports": [
+          "RTMP输入"
+        ]
+      }
+    ],
+    "connections": [
+      {
+        "id": "conn-1772531700347-0",
+        "from": "1772519061543",
+        "to": "1772523109594",
+        "label": "HDMI视频传输",
+        "type": "HDMI",
+        "color": "hsl(var(--primary))",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "conn-1772531700347-1",
+        "from": "ppt_pc",
+        "to": "1772530428492",
+        "label": "HDMI视频传输",
+        "type": "HDMI",
+        "color": "hsl(var(--primary))",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "conn-1772531700347-2",
+        "from": "1772523109594",
+        "to": "1772523611140",
+        "label": "USB视频传输",
+        "type": "USB",
+        "color": "hsl(var(--primary))",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "conn-1772531700347-3",
+        "from": "1772530428492",
+        "to": "1772523611140",
+        "label": "USB视频传输",
+        "type": "USB",
+        "color": "hsl(var(--primary))",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "conn-1772531700347-4",
+        "from": "1772523747615",
+        "to": "1772523611140",
+        "label": "3.5mm音频传输",
+        "type": "3.5mm",
+        "color": "hsl(var(--primary))",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "conn-1772531700347-5",
+        "from": "1772523611140",
+        "to": "live_platform",
+        "label": "RTMP推流",
+        "type": "网络",
+        "color": "hsl(var(--primary))",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "conn-1772531700347-6",
+        "from": "1772530428492",
+        "to": "1772523713224",
+        "label": "HDMI环出无延迟PPT信号",
+        "type": "HDMI",
+        "color": "hsl(var(--primary))",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      }
+    ],
+    "description": "本方案完全基于六层剪辑室自有可用设备实现，无跨区设备调用，完美满足所有限制需求：1. 无需插拔线材，2张美乐维采集卡分别独立采集摄像机和PPT信号；2. 利用采集卡2的HDMI环出功能，PPT电脑单HDMI口同时实现「信号进直播电脑混流推流」和「直连小米电视输出无延迟纯净题词画面」；3. 直播电脑可自由切换纯摄像机、纯PPT、画中画三种直播模式，音频由boya麦克风直接接入直播电脑混流，全程无额外采购。",
+    "warnings": [
+      "需提前将PPT电脑分辨率调整为1920*1080/60fps，避免采集时出现黑边",
+      "采集卡环出功能为硬件自带，无需额外驱动配置，连接即可使用",
+      "若需混合PPT自带音频，可将PPT电脑3.5mm输出接入直播电脑音频输入端口"
+    ],
+    "project_id": 1772523925522,
+    "created_at": "2026-03-04T04:10:30.387Z",
+    "updated_at": "2026-03-09T06:07:54.384Z"
+  },
+  {
+    "id": 1774838215565,
+    "name": "测试邓紫棋",
+    "nodes": [
+      {
+        "id": "device-1",
+        "name": "森海塞尔Digital 9000手持麦克风",
+        "type": "声音类",
+        "position": {
+          "x": 64,
+          "y": 35
+        },
+        "ports": [
+          "无线输出"
+        ]
+      },
+      {
+        "id": "device-2",
+        "name": "森海塞尔EW500 G4备用麦克风",
+        "type": "声音类",
+        "position": {
+          "x": 40,
+          "y": 128
+        },
+        "ports": [
+          "无线输出"
+        ]
+      },
+      {
+        "id": "device-3",
+        "name": "森海塞尔SR 2050 IEM耳返系统",
+        "type": "声音类",
+        "position": {
+          "x": 32,
+          "y": 230
+        },
+        "ports": [
+          "模拟输入",
+          "无线输出"
+        ]
+      },
+      {
+        "id": "device-4",
+        "name": "无线信号分配器",
+        "type": "切线类",
+        "position": {
+          "x": 345,
+          "y": 25
+        },
+        "ports": [
+          "无线输入",
+          "AES/EBU输出",
+          "模拟XLR输出"
+        ]
+      },
+      {
+        "id": "device-5",
+        "name": "DiGiCo SD7主数字调音台",
+        "type": "切线类",
+        "position": {
+          "x": 312,
+          "y": 209
+        },
+        "ports": [
+          "AES/EBU输入",
+          "模拟XLR输入",
+          "AES/EBU输出",
+          "模拟XLR输出",
+          "双电源输入"
+        ]
+      },
+      {
+        "id": "device-6",
+        "name": "DiGiCo SD10备用数字调音台",
+        "type": "切线类",
+        "position": {
+          "x": 587,
+          "y": 525
+        },
+        "ports": [
+          "AES/EBU输入",
+          "模拟XLR输入",
+          "AES/EBU输出",
+          "模拟XLR输出",
+          "双电源输入"
+        ]
+      },
+      {
+        "id": "device-7",
+        "name": "Lake LM44主音频处理器",
+        "type": "声音类",
+        "position": {
+          "x": 562,
+          "y": 91
+        },
+        "ports": [
+          "AES/EBU输入",
+          "模拟XLR输入",
+          "AES/EBU输出",
+          "双电源输入"
+        ]
+      },
+      {
+        "id": "device-8",
+        "name": "Lake LM44备用音频处理器",
+        "type": "声音类",
+        "position": {
+          "x": 757,
+          "y": 342
+        },
+        "ports": [
+          "AES/EBU输入",
+          "模拟XLR输入",
+          "AES/EBU输出",
+          "双电源输入"
+        ]
+      },
+      {
+        "id": "device-9",
+        "name": "功放集群（带通道备份）",
+        "type": "声音类",
+        "position": {
+          "x": 730,
+          "y": 203
+        },
+        "ports": [
+          "AES/EBU输入",
+          "Speakon输出",
+          "双电源输入"
+        ]
+      },
+      {
+        "id": "device-10",
+        "name": "L-Acoustics K1主扩线阵列",
+        "type": "声音类",
+        "position": {
+          "x": 1350,
+          "y": 50
+        },
+        "ports": [
+          "Speakon输入"
+        ]
+      },
+      {
+        "id": "device-11",
+        "name": "L-Acoustics K2侧补线阵列",
+        "type": "声音类",
+        "position": {
+          "x": 1350,
+          "y": 125
+        },
+        "ports": [
+          "Speakon输入"
+        ]
+      },
+      {
+        "id": "device-12",
+        "name": "L-Acoustics KS28超低音箱",
+        "type": "声音类",
+        "position": {
+          "x": 1350,
+          "y": 200
+        },
+        "ports": [
+          "Speakon输入"
+        ]
+      },
+      {
+        "id": "device-13",
+        "name": "L-Acoustics X15 HiQ舞台返听",
+        "type": "声音类",
+        "position": {
+          "x": 1350,
+          "y": 275
+        },
+        "ports": [
+          "Speakon输入"
+        ]
+      },
+      {
+        "id": "device-14",
+        "name": "UPS不间断电源",
+        "type": "现场建设类",
+        "position": {
+          "x": 302,
+          "y": 544
+        },
+        "ports": [
+          "市电输入",
+          "发电机输入",
+          "电源输出"
+        ]
+      }
+    ],
+    "connections": [
+      {
+        "id": "conn-1",
+        "from": "device-1",
+        "to": "device-4",
+        "label": "无线数字传输",
+        "type": "无线",
+        "color": "#1f77b4",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "conn-2",
+        "from": "device-2",
+        "to": "device-4",
+        "label": "无线备份传输",
+        "type": "无线",
+        "color": "#aec7e8",
+        "lineStyle": "dashed",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "conn-3",
+        "from": "device-4",
+        "to": "device-5",
+        "label": "AES/EBU数字信号",
+        "type": "音频线",
+        "color": "#ff7f0e",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "conn-4",
+        "from": "device-4",
+        "to": "device-6",
+        "label": "模拟XLR备份信号",
+        "type": "XLR线",
+        "color": "#ffbb78",
+        "lineStyle": "dashed",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "conn-5",
+        "from": "device-5",
+        "to": "device-7",
+        "label": "AES/EBU数字输出",
+        "type": "音频线",
+        "color": "#2ca02c",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "conn-6",
+        "from": "device-6",
+        "to": "device-8",
+        "label": "模拟XLR备份输出",
+        "type": "XLR线",
+        "color": "#98df8a",
+        "lineStyle": "dashed",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "conn-7",
+        "from": "device-7",
+        "to": "device-9",
+        "label": "AES/EBU主信号",
+        "type": "音频线",
+        "color": "#d62728",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "conn-8",
+        "from": "device-8",
+        "to": "device-9",
+        "label": "AES/EBU备份信号",
+        "type": "音频线",
+        "color": "#ff9896",
+        "lineStyle": "dashed",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "conn-9",
+        "from": "device-9",
+        "to": "device-10",
+        "label": "Speakon音箱线",
+        "type": "音箱线",
+        "color": "#9467bd",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "conn-10",
+        "from": "device-9",
+        "to": "device-11",
+        "label": "Speakon音箱线",
+        "type": "音箱线",
+        "color": "#9467bd",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "conn-11",
+        "from": "device-9",
+        "to": "device-12",
+        "label": "Speakon音箱线",
+        "type": "音箱线",
+        "color": "#9467bd",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "conn-12",
+        "from": "device-9",
+        "to": "device-13",
+        "label": "Speakon音箱线",
+        "type": "音箱线",
+        "color": "#9467bd",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "conn-13",
+        "from": "device-14",
+        "to": "device-5",
+        "label": "冗余电源供应",
+        "type": "电源线",
+        "color": "#7f7f7f",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "conn-14",
+        "from": "device-14",
+        "to": "device-6",
+        "label": "冗余电源供应",
+        "type": "电源线",
+        "color": "#7f7f7f",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "conn-15",
+        "from": "device-14",
+        "to": "device-7",
+        "label": "冗余电源供应",
+        "type": "电源线",
+        "color": "#7f7f7f",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "conn-16",
+        "from": "device-14",
+        "to": "device-8",
+        "label": "冗余电源供应",
+        "type": "电源线",
+        "color": "#7f7f7f",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "conn-17",
+        "from": "device-14",
+        "to": "device-9",
+        "label": "冗余电源供应",
+        "type": "电源线",
+        "color": "#7f7f7f",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "conn-18",
+        "from": "device-5",
+        "to": "device-3",
+        "label": "耳返混音信号",
+        "type": "XLR线",
+        "color": "#17becf",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      }
+    ],
+    "description": "本方案为顶级演唱会双冗余音视频链路架构，参考邓紫棋巡演公开配置设计：音频链路采用森海塞尔全系列无线系统作为拾音端，搭配DiGiCo双数字调音台、Lake双音频处理器、冗余功放集群的全链路备份架构，扬声器采用L-Acoustics K1/K2/KS28/X15组合满足大型体育场覆盖需求，全链路关键节点采用数字+模拟双信号、双电源冗余设计，单点故障无感知切换，满足3-5万人规模大型演唱会的高可靠性要求。",
+    "warnings": [
+      "所有无线设备需提前1-2周对演出场地做频谱扫描，避开5G、对讲机等干扰源，预留10%以上备用频率",
+      "电源系统需采用市电+备用发电机+UPS三级冗余设计，切换时间需<10ms避免音频中断",
+      "扬声器系统需根据场馆声学特性做专业声场校准，保障全场声压级均匀度±3dB以内",
+      "核心设备均需配置硬件备份，演出前需完成至少2次全链路故障切换测试",
+      "该配置为大型体育场规格，3000人以下小型演出可适当精简为DiGiCo SD9调音台+L-Acoustics K2主扩系统降低成本"
+    ],
+    "project_id": null,
+    "created_at": "2026-03-30T02:36:55.565Z",
+    "updated_at": "2026-03-30T02:36:55.565Z"
+  },
+  {
+    "id": 1774955144273,
+    "name": "外部设备声音想接入到一年级",
+    "nodes": [
+      {
+        "id": "device-1",
+        "name": "tf调音台",
+        "type": "切线类",
+        "position": {
+          "x": 500,
+          "y": 150
+        },
+        "ports": [
+          "Dante输入",
+          "XLR输入(19/20)",
+          "室外XLR输入",
+          "主输出"
+        ]
+      },
+      {
+        "id": "device-2",
+        "name": "专业外部音频设备（XLR输出）",
+        "type": "声音类",
+        "position": {
+          "x": 100,
+          "y": 100
+        },
+        "ports": [
+          "XLR输出"
+        ]
+      },
+      {
+        "id": "device-3",
+        "name": "Dante网络音频设备",
+        "type": "声音类",
+        "position": {
+          "x": 100,
+          "y": 250
+        },
+        "ports": [
+          "网络RJ45输出"
+        ]
+      },
+      {
+        "id": "device-4",
+        "name": "消费级外部音频设备（3.5mm输出）",
+        "type": "声音类",
+        "position": {
+          "x": 100,
+          "y": 400
+        },
+        "ports": [
+          "3.5mm输出"
+        ]
+      },
+      {
+        "id": "device-5",
+        "name": "雅马哈调音小台子",
+        "type": "切线类",
+        "position": {
+          "x": 300,
+          "y": 400
+        },
+        "ports": [
+          "3.5mm输入",
+          "XLR输出"
+        ]
+      },
+      {
+        "id": "device-6",
+        "name": "网络交换机",
+        "type": "网络类",
+        "position": {
+          "x": 300,
+          "y": 250
+        },
+        "ports": [
+          "网络RJ45输入",
+          "网络RJ45输出"
+        ]
+      },
+      {
+        "id": "device-7",
+        "name": "时序电源",
+        "type": "现场建设类",
+        "position": {
+          "x": 700,
+          "y": 100
+        },
+        "ports": [
+          "电源输出"
+        ]
+      },
+      {
+        "id": "device-8",
+        "name": "音频处理器",
+        "type": "声音类",
+        "position": {
+          "x": 700,
+          "y": 250
+        },
+        "ports": [
+          "音频输入",
+          "音频输出"
+        ]
+      },
+      {
+        "id": "device-9",
+        "name": "阵列音箱/台唇音箱/直播链路",
+        "type": "声音类",
+        "position": {
+          "x": 900,
+          "y": 250
+        },
+        "ports": [
+          "音频输入"
+        ]
+      }
+    ],
+    "connections": [
+      {
+        "id": "conn-1",
+        "from": "device-2",
+        "to": "device-1",
+        "label": "XLR平衡线",
+        "type": "XLR",
+        "color": "#2ecc71",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "conn-2",
+        "from": "device-3",
+        "to": "device-6",
+        "label": "网线",
+        "type": "网络RJ45",
+        "color": "#3498db",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "conn-3",
+        "from": "device-6",
+        "to": "device-1",
+        "label": "Dante音频流",
+        "type": "网络",
+        "color": "#3498db",
+        "lineStyle": "dashed",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "conn-4",
+        "from": "device-4",
+        "to": "device-5",
+        "label": "3.5mm音频线",
+        "type": "3.5mm",
+        "color": "#f39c12",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "conn-5",
+        "from": "device-5",
+        "to": "device-1",
+        "label": "XLR平衡线",
+        "type": "XLR",
+        "color": "#f39c12",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "conn-6",
+        "from": "device-1",
+        "to": "device-8",
+        "label": "XLR平衡线",
+        "type": "XLR",
+        "color": "#e74c3c",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "conn-7",
+        "from": "device-8",
+        "to": "device-9",
+        "label": "XLR平衡线",
+        "type": "XLR",
+        "color": "#e74c3c",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "conn-8",
+        "from": "device-7",
+        "to": "device-1",
+        "label": "供电",
+        "type": "电源",
+        "color": "#9b59b6",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "conn-9",
+        "from": "device-7",
+        "to": "device-5",
+        "label": "供电",
+        "type": "电源",
+        "color": "#9b59b6",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "conn-10",
+        "from": "device-7",
+        "to": "device-8",
+        "label": "供电",
+        "type": "电源",
+        "color": "#9b59b6",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      }
+    ],
+    "description": "本方案为一年级分区外部音频接入方案，提供三种标准化接入路径：1.专业设备通过XLR平衡线直接接入tf调音台，稳定性最高；2.IP化设备通过网络交换机接入Dante音频通道，适合远程/数字化场景；3.消费级设备通过3.5mm接口接入临时调音小台子后汇入主调音台，适配民用设备。所有音频信号经过tf调音台处理后输出到音频处理器，最终送至分区内音箱或直播链路，时序电源统一管理设备供电保障系统安全。",
+    "warnings": [
+      "接入前确认外部设备输出电平，避免过高电平烧坏调音台输入模块",
+      "长距离传输优先使用XLR平衡接口，抗干扰能力远强于3.5mm非平衡接口",
+      "设备上电顺序：先开外部设备→再开调音台→最后开功放/音箱，关机顺序相反避免电流冲击",
+      "接入后请关闭调音台对应输入通道的本地监听输出，避免产生啸叫",
+      "使用Dante接入时需确保外部设备与tf调音台在同一网段且Dante域名配置正确",
+      "【⚠️ 风险提示】",
+      "本方案所有设备风险等级较低，运行稳定。若临时使用雅马哈调音小台子扩展，设备为低风险等级，无需额外应急预案。",
+      "【📋 软件状态】",
+      "本方案涉及的tf调音台、雅马哈调音小台子均无软件依赖或软件状态正常，可直接使用。",
+      "【🔄 环路检测】",
+      "本方案信号流向为：外部设备输入 → 调音台处理 → 后端输出，无闭合信号回路，不存在音频反馈环路风险。",
+      "> 注意：接入后请关闭调音台对应输入通道的监听输出到本地扬声器的路径，避免麦克风拾取扬声器声音产生啸叫。",
+      "【🤖 AI增强建议】",
+      "**信号质量增强**：接入后可通过tf调音台内置的AI噪声门功能，自动过滤外部设备输入的底噪、环境杂音，提升音频清晰度。",
+      "**自动电平控制**：开启调音台自动增益功能，避免外部设备输入电平波动过大导致声音忽大忽小或削波失真。"
+    ],
+    "project_id": null,
+    "created_at": "2026-03-31T11:05:44.273Z",
+    "updated_at": "2026-03-31T11:05:44.273Z"
+  },
+  {
+    "id": 1774955360800,
+    "name": "外部设备声音想接入到一年级，不想接调音台，我该怎么接？",
+    "nodes": [
+      {
+        "id": "device-1",
+        "name": "外部音频设备",
+        "type": "声音类",
+        "position": {
+          "x": 100,
+          "y": 200
+        },
+        "ports": [
+          "3.5mm输出",
+          "XLR输出",
+          "HDMI输出",
+          "USB输出",
+          "蓝牙输出"
+        ]
+      },
+      {
+        "id": "device-2",
+        "name": "音频转换器/适配器",
+        "type": "切线类",
+        "position": {
+          "x": 350,
+          "y": 200
+        },
+        "ports": [
+          "3.5mm输入",
+          "XLR输入",
+          "HDMI输入",
+          "3.5mm输出",
+          "USB输出"
+        ]
+      },
+      {
+        "id": "device-3",
+        "name": "蓝牙接收器",
+        "type": "声音类",
+        "position": {
+          "x": 350,
+          "y": 300
+        },
+        "ports": [
+          "蓝牙输入",
+          "3.5mm输出",
+          "USB供电口"
+        ]
+      },
+      {
+        "id": "device-4",
+        "name": "一年级教室扩声系统",
+        "type": "声音类",
+        "position": {
+          "x": 600,
+          "y": 200
+        },
+        "ports": [
+          "3.5mm输入",
+          "XLR输入",
+          "HDMI输入",
+          "USB输入"
+        ]
+      },
+      {
+        "id": "device-5",
+        "name": "tf调音台（旁路备用）",
+        "type": "切线类",
+        "position": {
+          "x": 600,
+          "y": 350
+        },
+        "ports": [
+          "XLR输入",
+          "Dante输入"
+        ]
+      }
+    ],
+    "connections": [
+      {
+        "id": "conn-1",
+        "from": "device-1",
+        "to": "device-2",
+        "label": "3.5mm/XLR/HDMI有线连接",
+        "type": "音频线",
+        "color": "#3498db",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "conn-2",
+        "from": "device-2",
+        "to": "device-4",
+        "label": "3.5mm/USB输出到扩声",
+        "type": "音频线",
+        "color": "#2ecc71",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "conn-3",
+        "from": "device-1",
+        "to": "device-3",
+        "label": "蓝牙无线传输",
+        "type": "无线连接",
+        "color": "#f39c12",
+        "lineStyle": "dashed",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "conn-4",
+        "from": "device-3",
+        "to": "device-4",
+        "label": "3.5mm音频输出",
+        "type": "音频线",
+        "color": "#f39c12",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "conn-5",
+        "from": "device-1",
+        "to": "device-4",
+        "label": "USB直连（支持USB解码时）",
+        "type": "USB线",
+        "color": "#9b59b6",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      }
+    ],
+    "description": "本方案为外部音频设备接入一年级教室且绕过调音台的专属链路设计，提供三种可选接入路径：1. 有线直连方案：外部设备通过匹配接口的音频线/转换器直接接入教室扩声系统，稳定性最高无延迟；2. 蓝牙无线方案：通过蓝牙接收器实现无线音频传输，无需布线操作简便；3. USB直连方案：适配带USB解码功能的扩声设备，无需额外转接线。所有路径均完全旁路现有tf调音台，满足用户不接调音台的需求，同时保留调音台作为备用接入选项。",
+    "warnings": [
+      "连接前需将所有设备音量调至最低，避免接入瞬间爆音损坏音响设备",
+      "长距离传输（≥10米）建议使用带屏蔽层的音频线，防止出现电流杂音",
+      "蓝牙方案存在轻微延迟，不适合直播、视频会议等低延迟需求场景",
+      "接入前需确认教室扩声系统的可用输入接口类型，选择匹配的适配器/线材",
+      "若扩声系统为教学一体机，需在系统设置中将音频输出切换为外接扩声模式"
+    ],
+    "project_id": null,
+    "created_at": "2026-03-31T11:09:20.800Z",
+    "updated_at": "2026-03-31T11:09:20.800Z"
+  },
+  {
+    "id": 1779280000001,
+    "name": "5层一年级音频线路",
+    "nodes": [
+      {
+        "id": "node-4f-processor",
+        "name": "4层音频处理器",
+        "type": "声音类",
+        "position": {
+          "x": 320,
+          "y": 220
+        },
+        "ports": [
+          "3.5mm输入(×6)",
+          "数字输入",
+          "Dante输入",
+          "主输出",
+          "辅助输出"
+        ]
+      },
+      {
+        "id": "node-5f-processor",
+        "name": "5层音频处理器",
+        "type": "声音类",
+        "position": {
+          "x": 820,
+          "y": 220
+        },
+        "ports": [
+          "无线接收输入(×5)",
+          "Dante输入",
+          "模拟输入",
+          "主输出(×4)",
+          "监听输出"
+        ]
+      },
+      {
+        "id": "node-dante-card",
+        "name": "DANTE卡",
+        "type": "网络类",
+        "position": {
+          "x": 570,
+          "y": 350
+        },
+        "ports": [
+          "网络RJ45入(×2)",
+          "网络RJ45出(×2)"
+        ]
+      },
+      {
+        "id": "node-mixer",
+        "name": "调音台",
+        "type": "切线类",
+        "position": {
+          "x": 570,
+          "y": 480
+        },
+        "ports": [
+          "Dante/XLR/3.5mm输入",
+          "主输出",
+          "监听输出"
+        ]
+      },
+      {
+        "id": "node-4f-switch",
+        "name": "4层交换机",
+        "type": "网络类",
+        "position": {
+          "x": 450,
+          "y": 280
+        },
+        "ports": [
+          "网络RJ45入",
+          "网络RJ45出"
+        ]
+      },
+      {
+        "id": "node-5f-switch",
+        "name": "5层交换机",
+        "type": "网络类",
+        "position": {
+          "x": 700,
+          "y": 280
+        },
+        "ports": [
+          "网络RJ45入",
+          "网络RJ45出"
+        ]
+      },
+      {
+        "id": "node-hui-shengka",
+        "name": "会室主声卡",
+        "type": "声音类",
+        "position": {
+          "x": 30,
+          "y": 240
+        },
+        "ports": [
+          "USB输出",
+          "3.5mm输出"
+        ]
+      },
+      {
+        "id": "node-pingtai-35",
+        "name": "评台5层口2'",
+        "type": "接口类",
+        "position": {
+          "x": 80,
+          "y": 80
+        },
+        "ports": [
+          "3.5mm输出"
+        ]
+      },
+      {
+        "id": "node-wudao-rh-35",
+        "name": "舞台右后侧3.5插口1'",
+        "type": "接口类",
+        "position": {
+          "x": 180,
+          "y": 80
+        },
+        "ports": [
+          "3.5mm输出"
+        ]
+      },
+      {
+        "id": "node-wudao-rh2-35",
+        "name": "舞台后右侧3.5插口1'",
+        "type": "接口类",
+        "position": {
+          "x": 280,
+          "y": 80
+        },
+        "ports": [
+          "3.5mm输出"
+        ]
+      },
+      {
+        "id": "node-wudao-lh-35",
+        "name": "舞台后左其他3.5插口1'",
+        "type": "接口类",
+        "position": {
+          "x": 380,
+          "y": 80
+        },
+        "ports": [
+          "3.5mm输出"
+        ]
+      },
+      {
+        "id": "node-caozuo-out-35",
+        "name": "操作间外放3.5插口2'",
+        "type": "接口类",
+        "position": {
+          "x": 650,
+          "y": 80
+        },
+        "ports": [
+          "3.5mm输出"
+        ]
+      },
+      {
+        "id": "node-caozuo-in-35",
+        "name": "操作间内墙3.5插口2'",
+        "type": "接口类",
+        "position": {
+          "x": 760,
+          "y": 80
+        },
+        "ports": [
+          "3.5mm输出"
+        ]
+      },
+      {
+        "id": "node-handheld-1",
+        "name": "手持话筒主机1",
+        "type": "声音类",
+        "position": {
+          "x": 870,
+          "y": 80
+        },
+        "ports": [
+          "无线输出"
+        ]
+      },
+      {
+        "id": "node-handheld-2",
+        "name": "手持话筒主机2",
+        "type": "声音类",
+        "position": {
+          "x": 950,
+          "y": 80
+        },
+        "ports": [
+          "无线输出"
+        ]
+      },
+      {
+        "id": "node-handheld-3",
+        "name": "手持话筒主机3",
+        "type": "声音类",
+        "position": {
+          "x": 1030,
+          "y": 80
+        },
+        "ports": [
+          "无线输出"
+        ]
+      },
+      {
+        "id": "node-handheld-4",
+        "name": "手持话筒主机4",
+        "type": "声音类",
+        "position": {
+          "x": 1110,
+          "y": 80
+        },
+        "ports": [
+          "无线输出"
+        ]
+      },
+      {
+        "id": "node-headset-host",
+        "name": "头戴话筒主机",
+        "type": "声音类",
+        "position": {
+          "x": 1190,
+          "y": 120
+        },
+        "ports": [
+          "无线输出"
+        ]
+      },
+      {
+        "id": "node-monitor-spkr",
+        "name": "监听音箱",
+        "type": "声音类",
+        "position": {
+          "x": 820,
+          "y": 400
+        },
+        "ports": [
+          "音频输入"
+        ]
+      },
+      {
+        "id": "node-sing-amp",
+        "name": "唱歌前级功放",
+        "type": "声音类",
+        "position": {
+          "x": 940,
+          "y": 400
+        },
+        "ports": [
+          "音频输入",
+          "音箱输出"
+        ]
+      },
+      {
+        "id": "node-live-5f-1",
+        "name": "直播前5层口1",
+        "type": "接口类",
+        "position": {
+          "x": 1060,
+          "y": 380
+        },
+        "ports": [
+          "音频输入"
+        ]
+      },
+      {
+        "id": "node-live-5f-2",
+        "name": "直播前5层口2",
+        "type": "接口类",
+        "position": {
+          "x": 1180,
+          "y": 400
+        },
+        "ports": [
+          "音频输入"
+        ]
+      },
+      {
+        "id": "node-monitor-headphone",
+        "name": "监听耳机",
+        "type": "声音类",
+        "position": {
+          "x": 720,
+          "y": 560
+        },
+        "ports": [
+          "3.5mm输入"
+        ]
+      },
+      {
+        "id": "node-shenlu-2",
+        "name": "审录2'",
+        "type": "接口类",
+        "position": {
+          "x": 480,
+          "y": 360
+        },
+        "ports": [
+          "音频输入/输出"
+        ]
+      }
+    ],
+    "connections": [
+      {
+        "id": "c-001",
+        "from": "node-pingtai-35",
+        "to": "node-4f-processor",
+        "label": "3.5mm模拟音频",
+        "type": "3.5mm",
+        "color": "#3498db",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "c-002",
+        "from": "node-wudao-rh-35",
+        "to": "node-4f-processor",
+        "label": "3.5mm模拟音频",
+        "type": "3.5mm",
+        "color": "#3498db",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "c-003",
+        "from": "node-wudao-rh2-35",
+        "to": "node-4f-processor",
+        "label": "3.5mm模拟音频",
+        "type": "3.5mm",
+        "color": "#3498db",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "c-004",
+        "from": "node-wudao-lh-35",
+        "to": "node-4f-processor",
+        "label": "3.5mm模拟音频",
+        "type": "3.5mm",
+        "color": "#3498db",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "c-005",
+        "from": "node-caozuo-out-35",
+        "to": "node-4f-processor",
+        "label": "3.5mm模拟音频",
+        "type": "3.5mm",
+        "color": "#3498db",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "c-006",
+        "from": "node-caozuo-in-35",
+        "to": "node-4f-processor",
+        "label": "3.5mm模拟音频",
+        "type": "3.5mm",
+        "color": "#3498db",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "c-007",
+        "from": "node-hui-shengka",
+        "to": "node-4f-processor",
+        "label": "USB/3.5mm数字音频",
+        "type": "USB",
+        "color": "#9b59b6",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "c-008",
+        "from": "node-4f-processor",
+        "to": "node-4f-switch",
+        "label": "Dante数字信号",
+        "type": "Dante",
+        "color": "#e74c3c",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "c-009",
+        "from": "node-4f-switch",
+        "to": "node-dante-card",
+        "label": "网线",
+        "type": "网络RJ45",
+        "color": "#7f8c8d",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "c-010",
+        "from": "node-dante-card",
+        "to": "node-5f-switch",
+        "label": "网线",
+        "type": "网络RJ45",
+        "color": "#7f8c8d",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "c-011",
+        "from": "node-5f-switch",
+        "to": "node-5f-processor",
+        "label": "Dante数字信号",
+        "type": "Dante",
+        "color": "#e74c3c",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "c-012",
+        "from": "node-handheld-1",
+        "to": "node-5f-processor",
+        "label": "无线射频",
+        "type": "无线",
+        "color": "#f39c12",
+        "lineStyle": "dashed",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "c-013",
+        "from": "node-handheld-2",
+        "to": "node-5f-processor",
+        "label": "无线射频",
+        "type": "无线",
+        "color": "#f39c12",
+        "lineStyle": "dashed",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "c-014",
+        "from": "node-handheld-3",
+        "to": "node-5f-processor",
+        "label": "无线射频",
+        "type": "无线",
+        "color": "#f39c12",
+        "lineStyle": "dashed",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "c-015",
+        "from": "node-handheld-4",
+        "to": "node-5f-processor",
+        "label": "无线射频",
+        "type": "无线",
+        "color": "#f39c12",
+        "lineStyle": "dashed",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "c-016",
+        "from": "node-headset-host",
+        "to": "node-5f-processor",
+        "label": "无线射频",
+        "type": "无线",
+        "color": "#f39c12",
+        "lineStyle": "dashed",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "c-017",
+        "from": "node-5f-processor",
+        "to": "node-monitor-spkr",
+        "label": "模拟音频输出",
+        "type": "模拟音频",
+        "color": "#2ecc71",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "c-018",
+        "from": "node-5f-processor",
+        "to": "node-sing-amp",
+        "label": "前级驱动信号",
+        "type": "模拟音频",
+        "color": "#2ecc71",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "c-019",
+        "from": "node-5f-processor",
+        "to": "node-live-5f-1",
+        "label": "直播推流信号",
+        "type": "模拟音频",
+        "color": "#e67e22",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "c-020",
+        "from": "node-5f-processor",
+        "to": "node-live-5f-2",
+        "label": "直播推流信号",
+        "type": "模拟音频",
+        "color": "#e67e22",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "c-021",
+        "from": "node-5f-processor",
+        "to": "node-mixer",
+        "label": "Dante/模拟送入调音",
+        "type": "Dante",
+        "color": "#1abc9c",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "c-022",
+        "from": "node-mixer",
+        "to": "node-monitor-spkr",
+        "label": "监听补声",
+        "type": "模拟音频",
+        "color": "#1abc9c",
+        "lineStyle": "dashed",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "c-023",
+        "from": "node-mixer",
+        "to": "node-monitor-headphone",
+        "label": "3.5mm耳机输出",
+        "type": "3.5mm",
+        "color": "#1abc9c",
+        "lineStyle": "solid",
+        "arrowDirection": "forward"
+      },
+      {
+        "id": "c-024",
+        "from": "node-4f-switch",
+        "to": "node-shenlu-2",
+        "label": "审录分支",
+        "type": "网络RJ45",
+        "color": "#95a5a6",
+        "lineStyle": "dashed",
+        "arrowDirection": "forward"
+      }
+    ],
+    "description": "五层一年级音频系统完整链路拓扑。信号流向：前端采集（舞台/评台/操作间3.5mm墙面接口 + 会室声卡）→ 4层音频处理器汇聚 → Dante网络传输（4层交换机→DANTE卡→5层交换机）→ 5层音频处理器分发（手持话筒/头戴话筒无线直连5层处理器）→ 输出端（监听音箱、唱歌前级功放、直播推流口）。调音台作为并行处理节点，从5层处理器取信号后独立输出监听音箱和监听耳机。核心架构为「4层采集+Dante桥接+5层分发」的双层音频处理模式。",
+    "warnings": [
+      "Dante网络需确保4层与5层交换机在同一VLAN，延迟控制在5ms以内",
+      "无线话筒（手持×4 + 头戴）使用前需做频点规划，避免同频干扰",
+      "直播前5层口1/2为固定推流出口，接入前确认采样率匹配（48kHz推荐）",
+      "唱歌前级功放后级需注意阻抗匹配，避免过载失真",
+      "审录2'为旁路录制节点，不影响主链路运行"
+    ],
+    "project_id": null,
+    "source_image": "templates-import/测试1.png",
+    "created_at": "2026-05-18T14:00:00.000Z",
+    "updated_at": "2026-05-18T14:00:00.000Z"
+  },
+  {
+    "name": "一年级报告厅-Rooms会议音视频链路",
+    "description": "一年级报告厅AV改造拓扑图 - Rooms会议音视频信号完整链路，含编码器/解码器/网传/调音台/扬声器系统",
+    "source": "飞书wiki: 一年级报告厅AV改造拓扑图-20250819",
+    "source_url": "https://beike.feishu.cn/wiki/RXS3wtV6vi4SCLkjW75cPvSznBg",
+    "location": "一年级报告厅",
+    "scene": "Rooms会议",
+    "devices": [
+      "编码器",
+      "解码器",
+      "网传IN",
+      "网传OUT",
+      "时序电源IPS PS860",
+      "调音台Soundcraft Si EXPRESSION2",
+      "主扩扬声器JBL VRX928LA",
+      "主扩功放Crown XTI4002A",
+      "低音功放Crown XTI4002A",
+      "观众摄像机左",
+      "观众摄像机右",
+      "全景摄像机",
+      "讲台HDMI",
+      "操作间外墙HDMI",
+      "直播用6.5音频口",
+      "LED显示系统",
+      "HDMI矩阵",
+      "大屏控制器",
+      "DSP(Dante)",
+      "LED控制器",
+      "SWITCH网络交换机",
+      "TI设备",
+      "RoomsPC",
+      "采集卡(USB Capture HDMI Gen2)",
+      "摄像机(SRG-HD1M2)"
+    ],
+    "nodes": 24,
+    "mermaid": "graph LR\n    subgraph 输入源\n        A[\"讲台HDMI\"] B[\"观众摄像机左\"] C[\"观众摄像机右\"] D[\"全景摄像机\"] E[\"操作间外墙HDMI\"]\n    end\n    subgraph 编码传输\n        A --> ENC[\"编码器×6\"] B --> ENC C --> ENC D --> ENC E --> ENC\n        ENC --> NETIN[\"网传IN×3\"] --> NETOUT[\"网传OUT×7\"]\n    end\n    subgraph 解码输出\n        NETOUT --> DEC[\"解码器×6\"] --> MAT[\"HDMI矩阵\"] --> DSP[\"DSP Dante\"] & LEDC[\"LED控制器\"] & LED[\"LED显示系统\"]\n    end\n    subgraph 音频系统\n        A --> MIX[\"调音台 Soundcraft Si EXPRESSION2\"] --> AMP_M[\"主扩功放 Crown XTI4002A\"] & AMP_B[\"低音功放 Crown XTI4002A\"]\n        AMP_M --> SPK_M[\"主扩扬声器 JBL VRX928LA\"] AMP_B --> SPK_B[\"低音音箱\"]\n    end\n    subgraph 网络分发\n        NETOUT --> SW[\"SWITCH网络交换机\"] --> TI[\"TI设备\"]\n    end",
+    "plantuml": "skinparam backgroundColor #1a1a2e\nskinparam activity { BackgroundColor #16213e BorderColor #0f3460 FontColor #e94560 ArrowColor #e94560 }\nrectangle 输入源 {\n  rectangle A[\"讲台HDMI\"] rectangle B[\"观众摄像机左\"] rectangle C[\"观众摄像机右\"]\n  rectangle D[\"全景摄像机\"] rectangle E[\"操作间外墙HDMI\"]\n}\nrectangle 编码传输 {\n  rectangle ENC[\"编码器×6\"] rectangle NETIN[\"网传IN×3\"] rectangle NETOUT[\"网传OUT×7\"]\n}\nrectangle 解码输出 {\n  rectangle DEC[\"解码器×6\"] rectangle MAT[\"HDMI矩阵\"] rectangle DSP[\"DSP Dante\"]\n  rectangle LEDC[\"LED控制器\"] rectangle LED[\"LED显示系统\"]\n}\nrectangle 音频系统 {\n  rectangle MIX[\"调音台 Soundcraft Si EXPRESSION2\"]\n  rectangle AMP_M[\"主扩功放 Crown XTI4002A\"] rectangle AMP_B[\"低音功放 Crown XTI4002A\"]\n  rectangle SPK_M[\"主扩扬声器 JBL VRX928LA\"]\n}\nrectangle 网络分发 { rectangle SW[\"SWITCH网络交换机\"] rectangle TI[\"TI设备\"] }\nA --> ENC B --> ENC C --> ENC D --> ENC E --> ENC\nENC --> NETIN --> NETOUT\nNETOUT --> DEC --> MAT\nMAT --> DSP MAT --> LEDC MAT --> LED\nA --> MIX MIX --> AMP_M MIX --> AMP_B\nAMP_M --> SPK_M"
+  },
+  {
+    "name": "一年级报告厅-线下会议音视频链路",
+    "description": "线下会议：投屏PC→HDMI矩阵→大屏；MIC→调音台→功放→扬声器",
+    "source": "飞书wiki: 一年级报告厅AV改造拓扑图-20250819",
+    "source_url": "https://beike.feishu.cn/wiki/RXS3wtV6vi4SCLkjW75cPvSznBg",
+    "location": "一年级报告厅",
+    "scene": "线下会议",
+    "devices": [
+      "投屏PC",
+      "调音台PRO FX10",
+      "MIC接收器(线下会议)",
+      "音频解嵌器(线下会议)",
+      "音频处理器(线下会议)",
+      "功放CROWN(线下会议)",
+      "扬声器(线下会议)"
+    ],
+    "nodes": 7,
+    "mermaid": "graph LR\n    subgraph 视频\n        PC[\"投屏PC\"] -->|HDMI| MAT[\"HDMI矩阵\"] -->|HDMI| CTRL[\"大屏控制器\"] --> LED[\"LED/大屏\"]\n    end\n    subgraph 音频\n        MIC[\"MIC接收器×2\"] --> MIX[\"调音台PRO FX10\"]\n        MAT -->|HDMI音频| DE[\"音频解嵌器\"] --> MIX\n        MIX --> PROC[\"音频处理器\"] --> AMP[\"功放CROWN\"] --> SPK[\"扬声器\"]\n    end",
+    "plantuml": "skinparam backgroundColor #1a1a2e\nskinparam activity { BackgroundColor #16213e BorderColor #0f3460 FontColor #e94560 ArrowColor #e94560 }\nrectangle 视频 { rectangle PC[\"投屏PC\"] rectangle MAT[\"HDMI矩阵\"] rectangle CTRL[\"大屏控制器\"] rectangle LED[\"LED/大屏\"] }\nrectangle 音频 { rectangle MIC[\"MIC接收器×2\"] rectangle MIX[\"调音台PRO FX10\"] rectangle DE[\"音频解嵌器\"] rectangle PROC[\"音频处理器\"] rectangle AMP[\"功放CROWN\"] rectangle SPK[\"扬声器\"] }\nPC -->|\"HDMI\"| MAT -->|\"HDMI\"| CTRL --> LED\nMIC --> MIX MAT -->|\"HDMI音频\"| DE --> MIX MIX --> PROC --> AMP --> SPK"
+  },
+  {
+    "name": "一年级报告厅-直播会议音视频链路",
+    "description": "直播会议：投屏PC→HDMI矩阵→大屏；MIC/PPT音频→处理器→功放→扬声器；OBS录播",
+    "source": "飞书wiki: 一年级报告厅AV改造拓扑图-20250819",
+    "source_url": "https://beike.feishu.cn/wiki/RXS3wtV6vi4SCLkjW75cPvSznBg",
+    "location": "一年级报告厅",
+    "scene": "直播会议",
+    "devices": [
+      "投屏PC",
+      "HDMI矩阵",
+      "大屏控制器",
+      "LED显示系统",
+      "PPT PC音源(直播)",
+      "OBS主机(直播)",
+      "MIC接收器(线下会议)",
+      "音频处理器(线下会议)",
+      "扬声器(线下会议)"
+    ],
+    "nodes": 9,
+    "mermaid": "graph LR\n    PC[\"投屏PC\"] -->|HDMI| MAT[\"HDMI矩阵\"] -->|HDMI| CTRL[\"大屏控制器\"] --> LED[\"LED显示系统\"]\n    MIC[\"MIC接收器×2\"] --> PROC[\"音频处理器\"] --> AMP[\"功放CROWN\"] --> SPK[\"扬声器\"]\n    PPT[\"PPT PC音源\"] -->|3.5mm| PROC\n    MAT --> OBS[\"OBS主机\"]",
+    "plantuml": "skinparam backgroundColor #1a1a2e\nskinparam activity { BackgroundColor #16213e BorderColor #0f3460 FontColor #e94560 ArrowColor #e94560 }\nrectangle 设备 { rectangle PC[\"投屏PC\"] rectangle MAT[\"HDMI矩阵\"] rectangle CTRL[\"大屏控制器\"] rectangle LED[\"LED显示系统\"] rectangle MIC[\"MIC接收器×2\"] rectangle PROC[\"音频处理器\"] rectangle AMP[\"功放CROWN\"] rectangle SPK[\"扬声器\"] rectangle PPT[\"PPT PC音源\"] rectangle OBS[\"OBS主机\"] }\nPC -->|\"HDMI\"| MAT -->|\"HDMI\"| CTRL --> LED\nMIC --> PROC --> AMP --> SPK\nPPT -->|\"3.5mm\"| PROC\nMAT --> OBS"
+  },
+  {
+    "name": "2.2层分享区音视频链路",
+    "description": "2.2层分享区：PPT PC + 摄像机 → 环出采集卡 → HDMI矩阵 → 大屏控制器 → LED；OBS录播",
+    "source": "飞书wiki: 一年级报告厅AV改造拓扑图-20250819",
+    "source_url": "https://beike.feishu.cn/wiki/RXS3wtV6vi4SCLkjW75cPvSznBg",
+    "location": "2.2层",
+    "scene": "2.2层分享区",
+    "devices": [
+      "PPT PC(2.2层)",
+      "摄像机(2.2层)",
+      "环出采集卡(2.2层)",
+      "HDMI矩阵",
+      "大屏控制器",
+      "LED显示系统",
+      "OBS主机(直播)"
+    ],
+    "nodes": 7,
+    "mermaid": "graph LR\n    PPT[\"PPT PC(2.2层)\"] -->|HDMI| CAP[\"环出采集卡×2\"] -->|USB| OBS[\"OBS主机\"]\n    CAP -->|HDMI| MAT[\"HDMI矩阵\"] -->|HDMI| CTRL[\"大屏控制器\"] --> LED[\"LED显示系统\"]\n    CAM[\"摄像机(2.2层)\"] -->|HDMI| MAT",
+    "plantuml": "skinparam backgroundColor #1a1a2e\nskinparam activity { BackgroundColor #16213e BorderColor #0f3460 FontColor #e94560 ArrowColor #e94560 }\nrectangle 设备 { rectangle PPT[\"PPT PC(2.2层)\"] rectangle CAP[\"环出采集卡×2\"] rectangle CAM[\"摄像机(2.2层)\"] rectangle MAT[\"HDMI矩阵\"] rectangle CTRL[\"大屏控制器\"] rectangle LED[\"LED显示系统\"] rectangle OBS[\"OBS主机\"] }\nPPT -->|\"HDMI\"| CAP -->|\"USB\"| OBS\nCAP -->|\"HDMI\"| MAT -->|\"HDMI\"| CTRL --> LED\nCAM -->|\"HDMI\"| MAT"
+  },
+  {
+    "name": "3.8层分享区音视频链路",
+    "description": "3.8层分享区：声卡调音台 + MIC → 音频处理 → 功放 → 扬声器；PPT音源 → OBS",
+    "source": "飞书wiki: 一年级报告厅AV改造拓扑图-20250819",
+    "source_url": "https://beike.feishu.cn/wiki/RXS3wtV6vi4SCLkjW75cPvSznBg",
+    "location": "3.8层",
+    "scene": "3.8层分享区",
+    "devices": [
+      "声卡/调音台(3.8层)",
+      "MIC接收器(3.8层)",
+      "音频处理器(3.8层)",
+      "功放CROWN(3.8层)",
+      "扬声器(3.8层)",
+      "PPT PC音源(3.8层)",
+      "OBS主机(3.8层)"
+    ],
+    "nodes": 7,
+    "mermaid": "graph LR\n    subgraph 音频\n        MIC[\"MIC接收器×2\"] --> MIX[\"声卡/调音台(3.8层)\"] --> PROC[\"音频处理器(3.8层)\"] --> AMP[\"功放CROWN(3.8层)\"] --> SPK[\"扬声器(3.8层)\"]\n    end\n    subgraph 录播\n        PPT[\"PPT PC音源(3.8层)\"] -->|3.5mm| MIX --> OBS[\"OBS主机(3.8层)\"]\n    end",
+    "plantuml": "skinparam backgroundColor #1a1a2e\nskinparam activity { BackgroundColor #16213e BorderColor #0f3460 FontColor #e94560 ArrowColor #e94560 }\nrectangle 音频 { rectangle MIC[\"MIC接收器×2\"] rectangle MIX[\"声卡/调音台(3.8层)\"] rectangle PROC[\"音频处理器(3.8层)\"] rectangle AMP[\"功放CROWN(3.8层)\"] rectangle SPK[\"扬声器(3.8层)\"] }\nrectangle 录播 { rectangle PPT[\"PPT PC音源(3.8层)\"] rectangle OBS[\"OBS主机(3.8层)\"] }\nMIC --> MIX --> PROC --> AMP --> SPK\nPPT -->|\"3.5mm\"| MIX --> OBS"
+  },
+  {
+    "name": "福道食堂音视频链路",
+    "description": "福道食堂完整系统：多套中控(AMX/CRESTRON) + Rooms主机 + 音频(BIAMP/东微) + 视频(矩阵/分配器) + 麦克风 + 功放音箱",
+    "source": "飞书wiki: 一年级报告厅AV改造拓扑图-20250819",
+    "source_url": "https://beike.feishu.cn/wiki/RXS3wtV6vi4SCLkjW75cPvSznBg",
+    "location": "福道食堂",
+    "scene": "福道食堂",
+    "devices": [
+      "Rooms主机(福道)",
+      "墙插HDMI(福道)",
+      "手持无线麦克风ATW-3211/892xcH-TH",
+      "手持无线麦克风ATW-3212/C510",
+      "手持无线麦克风铁三角ATW2120",
+      "数字音频处理器BIAMP-Tesira FORTE CI",
+      "数字音频处理器东微ClearK4",
+      "全频音柱功率放大器Crown-XLS602D",
+      "吸顶音箱功率放大器Crown-XLS402D",
+      "音柱EAW-CXT600",
+      "吸顶音响EAW-CXT600",
+      "吸顶音响JBL-CBT50LA-1",
+      "画面分割器迈拓维矩MT-SW0401",
+      "视频处理器(福道)",
+      "LED/拼接屏(福道)",
+      "摄像机SRG-HD1M2(福道)",
+      "采集卡USB Capture HDMI Gen2(福道)",
+      "USB声卡Creative Sound Blaster Play3",
+      "USB外置声卡Gen2 Sound Blaster Play3",
+      "HDMI分配器(福道)",
+      "HDMI音频分离器BIAZE-ZH87",
+      "视频矩阵云辉新视CP-88H2A",
+      "天线分配器(福道)",
+      "中控主机AMX-NX-3200C",
+      "中控主机AMX-MCP-108",
+      "中控主机CRESTRON-CP4",
+      "中控面板AMX",
+      "中控面板CRESTRON-C2NI-CB-W-T",
+      "控制终端iPad",
+      "时序电源CAH-TDP-900",
+      "USB拓展坞(福道)"
+    ],
+    "nodes": 32,
+    "mermaid": "graph TB\n    subgraph 中控层\n        IPAD[\"控制终端iPad\"] --> CP_AMX[\"中控面板AMX\"] & CP_CR[\"中控面板CRESTRON-C2NI-CB-W-T\"]\n        CP_AMX --> CX1[\"中控主机AMX-NX-3200C\"]\n        CP_CR --> CX2[\"中控主机AMX-MCP-108\"] & CX3[\"中控主机CRESTRON-CP4\"]\n    end\n    subgraph 输入\n        HDMI_W[\"墙插HDMI×2\"] --> SPL[\"画面分割器MT-SW0401\"] & DIV[\"HDMI分配器×2\"] & VMAT[\"视频矩阵CP-88H2A\"]\n        CAM[\"摄像机SRG-HD1M2\"] --> CAP[\"采集卡USB Capture×2\"]\n        RM[\"Rooms主机×3\"] --> USBD[\"USB拓展坞\"] --> DIV\n    end\n    subgraph 音频处理\n        MIC1[\"铁三角ATW-3211\"] & MIC2[\"铁三角ATW-3212\"] & MIC3[\"铁三角ATW2120\"] --> BIAMP[\"BIAMP-Tesira FORTE CI\"]\n        BIAMP --> DSP1[\"东微ClearK4#1\"] --> DSP2[\"东微ClearK4#2\"]\n        DIV -->|HDMI音频| SEP[\"HDMI音频分离器BIAZE×2\"] --> DSP1\n    end\n    subgraph 功放输出\n        DSP1 --> AMP_F[\"Crown-XLS602D 全频功放\"] --> SPK_F[\"音柱EAW-CXT600×2\"]\n        DSP1 --> AMP_C[\"Crown-XLS402D×3 吸顶功放\"] --> SPK_C1[\"吸顶EAW-CXT600×2\"] & SPK_C2[\"JBL-CBT50LA-1\"]\n    end\n    subgraph 视频输出\n        SPL --> VPROC[\"视频处理器\"] & LED[\"LED/拼接屏\"]\n        VMAT --> LED DIV --> LED\n    end\n    subgraph 电源\n        PWR[\"时序电源CAH-TDP-900×2\"] -.->|供电| CX1 & CX2 & CX3 & BIAMP\n    end",
+    "plantuml": "skinparam backgroundColor #1a1a2e\nskinparam activity { BackgroundColor #16213e BorderColor #0f3460 FontColor #e94560 ArrowColor #e94560 }\nrectangle 中控层 { rectangle IPAD[\"控制终端iPad\"] rectangle CP_AMX[\"中控面板AMX\"] rectangle CP_CR[\"中控面板CRESTRON-C2NI-CB-W-T\"] rectangle CX1[\"中控主机AMX-NX-3200C\"] rectangle CX2[\"中控主机AMX-MCP-108\"] rectangle CX3[\"中控主机CRESTRON-CP4\"] }\nrectangle 输入 { rectangle HDMI_W[\"墙插HDMI×2\"] rectangle SPL[\"画面分割器MT-SW0401\"] rectangle DIV[\"HDMI分配器×2\"] rectangle VMAT[\"视频矩阵CP-88H2A\"] rectangle CAM[\"摄像机SRG-HD1M2\"] rectangle CAP[\"采集卡USB Capture×2\"] rectangle RM[\"Rooms主机×3\"] rectangle USBD[\"USB拓展坞\"] }\nrectangle 音频处理 { rectangle MIC1[\"铁三角ATW-3211\"] rectangle MIC2[\"铁三角ATW-3212\"] rectangle MIC3[\"铁三角ATW2120\"] rectangle BIAMP[\"BIAMP-Tesira FORTE CI\"] rectangle DSP1[\"东微ClearK4#1\"] rectangle DSP2[\"东微ClearK4#2\"] rectangle SEP[\"HDMI音频分离器BIAZE×2\"] }\nrectangle 功放输出 { rectangle AMP_F[\"Crown-XLS602D\"] rectangle SPK_F[\"音柱EAW-CXT600×2\"] rectangle AMP_C[\"Crown-XLS402D×3\"] rectangle SPK_C1[\"吸顶EAW-CXT600×2\"] rectangle SPK_C2[\"JBL-CBT50LA-1\"] }\nrectangle 视频输出 { rectangle VPROC[\"视频处理器\"] rectangle LED[\"LED/拼接屏\"] }\nrectangle 电源 { rectangle PWR[\"时序电源CAH-TDP-900×2\"] }\nIPAD --> CP_AMX IPAD --> CP_CR\nCP_AMX --> CX1 CP_CR --> CX2 CP_CR --> CX3\nHDMI_W --> SPL HDMI_W --> DIV HDMI_W --> VMAT\nCAM --> CAP RM --> USBD USBD --> DIV\nMIC1 --> BIAMP MIC2 --> BIAMP MIC3 --> BIAMP\nBIAMP --> DSP1 --> DSP2\nDIV -->|\"HDMI音频\"| SEP --> DSP1\nDSP1 --> AMP_F --> SPK_F\nDSP1 --> AMP_C --> SPK_C1 AMP_C --> SPK_C2\nSPL --> VPROC SPL --> LED VMAT --> LED DIV --> LED"
+  }
+]

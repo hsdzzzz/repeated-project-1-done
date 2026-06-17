@@ -1,0 +1,62 @@
+[
+  {
+    "id": "log-1777448071068-p4jsro4or",
+    "timestamp": "2026-04-29T07:34:31.068Z",
+    "actor": "admin_ai",
+    "action": "grant",
+    "userId": "test_user",
+    "capabilityId": "device_library_write",
+    "capabilityName": "设备库写入",
+    "reason": "管理员授权"
+  },
+  {
+    "id": "log-1777448076142-tojj4abti",
+    "timestamp": "2026-04-29T07:34:36.143Z",
+    "actor": "admin_ai",
+    "action": "revoke",
+    "userId": "test_user",
+    "capabilityId": "device_library_write",
+    "capabilityName": "设备库写入",
+    "reason": "权限回收"
+  },
+  {
+    "id": "log-1777448083731-9uglr96cj",
+    "timestamp": "2026-04-29T07:34:43.731Z",
+    "actor": "admin_ai",
+    "action": "grant",
+    "userId": "test_user2",
+    "capabilityId": "knowledge_write",
+    "capabilityName": "知识库写入",
+    "reason": "测试授权"
+  },
+  {
+    "id": "log-1777448568323-mp7aehcoo",
+    "timestamp": "2026-04-29T07:42:48.323Z",
+    "actor": "admin_ai",
+    "action": "grant",
+    "userId": "test_user_api",
+    "capabilityId": "linkage_modify",
+    "capabilityName": "链路修改",
+    "reason": "API 测试授权"
+  },
+  {
+    "id": "log-1777448731292-zsp54k79p",
+    "timestamp": "2026-04-29T07:45:31.292Z",
+    "actor": "admin_ai",
+    "action": "grant",
+    "userId": "demo_user",
+    "capabilityId": "device_library_write",
+    "capabilityName": "设备库写入",
+    "reason": "5.1.3 测试授权"
+  },
+  {
+    "id": "log-1777448731301-uv25rrx5a",
+    "timestamp": "2026-04-29T07:45:31.301Z",
+    "actor": "admin_ai",
+    "action": "grant",
+    "userId": "demo_user",
+    "capabilityId": "linkage_modify",
+    "capabilityName": "链路修改",
+    "reason": "5.1.3 测试授权"
+  }
+]

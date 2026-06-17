@@ -1,0 +1,26 @@
+[
+  {
+    "linkageId": 1,
+    "status": "degraded",
+    "uptime": 3600,
+    "latency": 12,
+    "bandwidth": 950,
+    "lastUpdate": "2026-04-29T06:55:00Z",
+    "connectionStatuses": [
+      {
+        "connectionId": 1,
+        "status": "down",
+        "sourceDeviceId": 1774505962327,
+        "targetDeviceId": 1774506109638,
+        "signalStrength": 0
+      },
+      {
+        "connectionId": 2,
+        "status": "up",
+        "sourceDeviceId": 1,
+        "targetDeviceId": 4,
+        "signalStrength": 98
+      }
+    ]
+  }
+]

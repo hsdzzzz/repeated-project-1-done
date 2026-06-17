@@ -1,0 +1,103 @@
+[
+  {
+    "id": "template-1",
+    "name": "一年级链路模板",
+    "description": "一年级标准设备链路模板",
+    "devices": [
+      {
+        "id": "template-cam-1",
+        "name": "一年级摄像机1",
+        "type": "摄像机",
+        "description": "一年级主摄像机",
+        "position": {"x": 100, "y": 100}
+      },
+      {
+        "id": "template-switcher-1",
+        "name": "一年级切换台",
+        "type": "切换台",
+        "description": "一年级视频切换",
+        "position": {"x": 350, "y": 100}
+      },
+      {
+        "id": "template-monitor-1",
+        "name": "一年级监视器",
+        "type": "监视器",
+        "description": "一年级预览监视器",
+        "position": {"x": 600, "y": 100}
+      }
+    ],
+    "connections": [
+      {
+        "id": "conn-1",
+        "from": "template-cam-1",
+        "to": "template-switcher-1",
+        "label": "SDI"
+      },
+      {
+        "id": "conn-2",
+        "from": "template-switcher-1",
+        "to": "template-monitor-1",
+        "label": "HDMI"
+      }
+    ],
+    "created_at": "2025-04-26T10:00:00.000Z",
+    "updated_at": "2025-04-26T10:00:00.000Z"
+  },
+  {
+    "id": "template-2",
+    "name": "户外直播模板",
+    "description": "户外直播设备链路模板",
+    "devices": [
+      {
+        "id": "template-cam-2",
+        "name": "户外摄像机1",
+        "type": "摄像机",
+        "description": "户外主摄像机",
+        "position": {"x": 100, "y": 100}
+      },
+      {
+        "id": "template-cam-3",
+        "name": "户外摄像机2",
+        "type": "摄像机",
+        "description": "户外副摄像机",
+        "position": {"x": 100, "y": 250}
+      },
+      {
+        "id": "template-switcher-2",
+        "name": "户外切换台",
+        "type": "切换台",
+        "description": "户外视频切换",
+        "position": {"x": 350, "y": 175}
+      },
+      {
+        "id": "template-encoder-1",
+        "name": "户外编码器",
+        "type": "编码器",
+        "description": "户外直播编码",
+        "position": {"x": 600, "y": 175}
+      }
+    ],
+    "connections": [
+      {
+        "id": "conn-3",
+        "from": "template-cam-2",
+        "to": "template-switcher-2",
+        "label": "SDI"
+      },
+      {
+        "id": "conn-4",
+        "from": "template-cam-3",
+        "to": "template-switcher-2",
+        "label": "SDI"
+      },
+      {
+        "id": "conn-5",
+        "from": "template-switcher-2",
+        "to": "template-encoder-1",
+        "label": "HDMI"
+      }
+    ],
+    "created_at": "2025-04-26T11:00:00.000Z",
+    "updated_at": "2025-04-26T11:00:00.000Z"
+  }
+]

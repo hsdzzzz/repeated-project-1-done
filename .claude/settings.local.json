@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where hermes *)",
+      "Bash(hermes --version)",
+      "Bash(hermes -v)",
+      "Bash(hermes *)",
+      "Bash(jobs)"
+    ]
+  }
+}

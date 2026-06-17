@@ -1,0 +1,100 @@
+[
+  {
+    "id": "device_library_read",
+    "name": "设备库读取",
+    "description": "查看设备库中的设备信息",
+    "permissionLevel": "basic",
+    "category": "device_library"
+  },
+  {
+    "id": "device_library_write",
+    "name": "设备库写入",
+    "description": "添加、编辑、删除设备库中的设备",
+    "permissionLevel": "advanced",
+    "category": "device_library"
+  },
+  {
+    "id": "knowledge_read",
+    "name": "知识库读取",
+    "description": "搜索和读取知识库内容",
+    "permissionLevel": "basic",
+    "category": "knowledge"
+  },
+  {
+    "id": "knowledge_write",
+    "name": "知识库写入",
+    "description": "添加、编辑知识库内容",
+    "permissionLevel": "advanced",
+    "category": "knowledge"
+  },
+  {
+    "id": "linkage_generate",
+    "name": "链路生成",
+    "description": "使用 AI 生成链路方案",
+    "permissionLevel": "basic",
+    "category": "linkage"
+  },
+  {
+    "id": "linkage_modify",
+    "name": "链路修改",
+    "description": "编辑和保存链路方案",
+    "permissionLevel": "advanced",
+    "category": "linkage"
+  },
+  {
+    "id": "deepagent_chat",
+    "name": "DeepAgent 对话",
+    "description": "与 DeepAgent 进行对话交互",
+    "permissionLevel": "basic",
+    "category": "ai"
+  },
+  {
+    "id": "detection_ping",
+    "name": "Ping 探测",
+    "description": "使用 ICMP Ping 探测设备",
+    "permissionLevel": "basic",
+    "category": "detection"
+  },
+  {
+    "id": "detection_mdns",
+    "name": "mDNS 发现",
+    "description": "使用 mDNS 发现网络设备",
+    "permissionLevel": "basic",
+    "category": "detection"
+  },
+  {
+    "id": "detection_dante",
+    "name": "Dante 监控",
+    "description": "监控 Dante 音频设备",
+    "permissionLevel": "advanced",
+    "category": "detection"
+  },
+  {
+    "id": "detection_ndi",
+    "name": "NDI 监控",
+    "description": "监控 NDI 视频设备",
+    "permissionLevel": "advanced",
+    "category": "detection"
+  },
+  {
+    "id": "detection_qsys",
+    "name": "Q-SYS 控制",
+    "description": "控制 Q-SYS 音视频系统",
+    "permissionLevel": "admin",
+    "category": "detection"
+  },
+  {
+    "id": "starlinkage_view",
+    "name": "星空监控查看",
+    "description": "查看 starlinkage 监控页面",
+    "permissionLevel": "basic",
+    "category": "monitoring"
+  },
+  {
+    "id": "capability_manage",
+    "name": "能力管理",
+    "description": "管理用户能力授权（仅限管理员）",
+    "permissionLevel": "admin",
+    "category": "admin"
+  }
+]

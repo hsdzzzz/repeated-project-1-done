@@ -1,0 +1,38 @@
+{
+  "default_user": [
+    "device_library_read",
+    "knowledge_read",
+    "linkage_generate",
+    "deepagent_chat",
+    "detection_ping",
+    "detection_mdns",
+    "starlinkage_view"
+  ],
+  "admin_user": [
+    "device_library_read",
+    "device_library_write",
+    "knowledge_read",
+    "knowledge_write",
+    "linkage_generate",
+    "linkage_modify",
+    "deepagent_chat",
+    "detection_ping",
+    "detection_mdns",
+    "detection_dante",
+    "detection_ndi",
+    "detection_qsys",
+    "starlinkage_view",
+    "capability_manage"
+  ],
+  "test_user": [],
+  "test_user2": [
+    "knowledge_write"
+  ],
+  "test_user_api": [
+    "linkage_modify"
+  ],
+  "demo_user": [
+    "device_library_write",
+    "linkage_modify"
+  ]
+}

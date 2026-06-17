@@ -1,0 +1,72 @@
+[
+  {
+    "deviceId": 1,
+    "deviceName": "bmd导播台",
+    "status": "online",
+    "lastSeen": "2026-04-29T06:55:00Z",
+    "temperature": 45,
+    "cpuUsage": 35,
+    "alarms": []
+  },
+  {
+    "deviceId": 4,
+    "deviceName": "tf调音台",
+    "status": "online",
+    "lastSeen": "2026-04-29T06:54:30Z",
+    "temperature": 38,
+    "cpuUsage": 25,
+    "alarms": []
+  },
+  {
+    "deviceId": 5,
+    "deviceName": "海康威视摄像头",
+    "status": "warning",
+    "lastSeen": "2026-04-29T06:52:00Z",
+    "temperature": 52,
+    "cpuUsage": 60,
+    "alarms": [
+      {
+        "id": "alarm-1",
+        "level": "warning",
+        "title": "摄像机帧率异常",
+        "message": "主摄像机帧率波动至 22-25 fps",
+        "time": "2026-04-29T06:50:00Z"
+      }
+    ]
+  },
+  {
+    "deviceId": 6,
+    "deviceName": "松下工程投影机",
+    "status": "critical",
+    "lastSeen": "2026-04-29T06:48:00Z",
+    "temperature": 82,
+    "cpuUsage": 85,
+    "alarms": [
+      {
+        "id": "alarm-2",
+        "level": "critical",
+        "title": "编码器温度过高",
+        "message": "编码核心温度 82°C",
+        "time": "2026-04-29T06:47:00Z"
+      }
+    ]
+  },
+  {
+    "deviceId": 1774505962327,
+    "deviceName": "舒尔麦克风tx发送",
+    "status": "offline",
+    "lastSeen": "2026-04-29T06:30:00Z",
+    "temperature": null,
+    "cpuUsage": null,
+    "alarms": []
+  },
+  {
+    "deviceId": 1774506109638,
+    "deviceName": "舒尔接收器RX",
+    "status": "online",
+    "lastSeen": "2026-04-29T06:55:30Z",
+    "temperature": 32,
+    "cpuUsage": 15,
+    "alarms": []
+  }
+]

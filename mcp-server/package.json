@@ -1,0 +1,15 @@
+{
+  "name": "feishu-device-mcp-server",
+  "version": "1.0.0",
+  "description": "飞书多维表格设备管理 MCP Server",
+  "main": "feishu-device.js",
+  "scripts": {
+    "start": "node feishu-device.js",
+    "deepagent": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "axios": "^1.6.0",
+    "dotenv": "^16.0.0"
+  }
+}

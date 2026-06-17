@@ -1,0 +1,566 @@
+{
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\eslint.config.mjs": {
+    "mtime": 1777088267.3156464,
+    "hash": "e3b3a3618688c3f613a13c3394a06aa1"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\next-env.d.ts": {
+    "mtime": 1779155909.5430515,
+    "hash": "d0f8375ae1199dc7acd3977fc33b78b8"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\next.config.ts": {
+    "mtime": 1777088267.3196464,
+    "hash": "52b909198660a45674f5177d7edbbe32"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\postcss.config.js": {
+    "mtime": 1777088267.3206463,
+    "hash": "42738423696d22c826f9df418b15de52"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\deepagent\\scripts\\load_env.py": {
+    "mtime": 1777088267.2886462,
+    "hash": "92f21b59d766f576caef6ab98087d1f8"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\deepagent\\src\\main.py": {
+    "mtime": 1777088267.2956462,
+    "hash": "b2af70615ba780342bfd183d7a8f4673"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\deepagent\\src\\__init__.py": {
+    "mtime": 1777088267.2916462,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\deepagent\\src\\agents\\agent.py": {
+    "mtime": 1777444981.4454556,
+    "hash": "f066626b123ee9012274615bdf38fe5b"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\deepagent\\src\\agents\\__init__.py": {
+    "mtime": 1777088267.2926462,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\deepagent\\src\\graphs\\__init__.py": {
+    "mtime": 1777088267.293646,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\deepagent\\src\\graphs\\nodes\\__init__.py": {
+    "mtime": 1777088267.2946463,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\deepagent\\src\\storage\\__init__.py": {
+    "mtime": 1777088267.2956462,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\deepagent\\src\\storage\\database\\db.py": {
+    "mtime": 1777088267.2976463,
+    "hash": "4ed2d6579ea4d88d8a40d988f7d7d6c3"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\deepagent\\src\\storage\\database\\__init__.py": {
+    "mtime": 1777088267.296646,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\deepagent\\src\\storage\\database\\shared\\model.py": {
+    "mtime": 1777088267.2986462,
+    "hash": "13324f3f52a5edbeec740fa1db3277cb"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\deepagent\\src\\storage\\database\\shared\\__init__.py": {
+    "mtime": 1777088267.2976463,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\deepagent\\src\\storage\\memory\\memory_saver.py": {
+    "mtime": 1777088267.2996461,
+    "hash": "9d679f68612b356382bab24c5e403b80"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\deepagent\\src\\storage\\memory\\__init__.py": {
+    "mtime": 1777088267.2996461,
+    "hash": "62a26077bde66467fe7573be7673e5bd"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\deepagent\\src\\storage\\s3\\s3_storage.py": {
+    "mtime": 1777088267.3016462,
+    "hash": "5756c0e2c90cfcbff84acffabe38f779"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\deepagent\\src\\storage\\s3\\__init__.py": {
+    "mtime": 1777088267.3006463,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\deepagent\\src\\tools\\connection_tool.py": {
+    "mtime": 1777444965.3755715,
+    "hash": "01faa690917cece33a47494ca12f3ccf"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\deepagent\\src\\tools\\knowledge_search_tool.py": {
+    "mtime": 1777442425.1317627,
+    "hash": "eae209100e75e91214db3439a33e6138"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\deepagent\\src\\tools\\web_search_tool.py": {
+    "mtime": 1777088267.3036463,
+    "hash": "90c95da254aa002890879baa5dd68372"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\deepagent\\src\\tools\\__init__.py": {
+    "mtime": 1777444981.4404557,
+    "hash": "8270a5d198b2ccd8c1cc949c7c51f025"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\deepagent\\src\\utils\\__init__.py": {
+    "mtime": 1777088267.3036463,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\deepagent\\src\\utils\\file\\file.py": {
+    "mtime": 1777088267.3056462,
+    "hash": "cacfd4d235ffd6eb983e9913538ea333"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\deepagent\\src\\utils\\file\\__init__.py": {
+    "mtime": 1777088267.3046463,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\mcp-server\\feishu-device.js": {
+    "mtime": 1778755074.2602718,
+    "hash": "f5313a8a8f9ab7d8405cabaa055382f3"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\mcp-server\\feishu-server.js": {
+    "mtime": 1778826801.1084888,
+    "hash": "6f9e8f878b66aa0802bfe9d9d18af2e0"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\mcp-server\\index.js": {
+    "mtime": 1777088267.3186464,
+    "hash": "ff184e647d0d028cd457861cfc2c342a"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\mcp-server\\test-client.js": {
+    "mtime": 1778755123.2543452,
+    "hash": "4ee5ff1f0a6c7f39346f104b05cc2ebb"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\mcp-server\\feishu\\client.js": {
+    "mtime": 1778818673.239286,
+    "hash": "817b3ee01949efe48dc014d59dcf22da"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\mcp-server\\feishu\\knowledge-client.js": {
+    "mtime": 1778818607.5887446,
+    "hash": "cdce5d6c83c80313787751f26efe1f97"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\mcp-server\\feishu\\knowledge-tools.js": {
+    "mtime": 1778818626.3486943,
+    "hash": "5e40008029708e6798c18ae27b9de8fe"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\mcp-server\\feishu\\tools.js": {
+    "mtime": 1778755057.183407,
+    "hash": "f2f0dd09bebc56ed72ba36cf76057ae6"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\scripts\\test-knowledge-api.js": {
+    "mtime": 1777088267.3236463,
+    "hash": "3944939f521a194215d4e20d42f5ec21"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\app\\layout.tsx": {
+    "mtime": 1778812671.7361186,
+    "hash": "dce6607dcb2a006927820bf988fb0d97"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\app\\page.tsx": {
+    "mtime": 1778812049.5174139,
+    "hash": "9af9d771bef858a7f2f46b44e98a2d78"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\app\\api\\audit-logs\\route.ts": {
+    "mtime": 1777431577.130807,
+    "hash": "b8a062a1593a7e5cc798980d2b2292c5"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\app\\api\\connections\\route.ts": {
+    "mtime": 1777444421.5384922,
+    "hash": "feba0d4cbb20fa2c4c6b0d3300c92775"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\app\\api\\dante\\route.ts": {
+    "mtime": 1777446843.0080779,
+    "hash": "15d7ae8be26302ed10579db12fd235f0"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\app\\api\\device-status\\route.ts": {
+    "mtime": 1777445668.1615052,
+    "hash": "ecebdb11b9d86fe4c0299c810049dd41"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\app\\api\\device-types\\route.ts": {
+    "mtime": 1777088267.3256464,
+    "hash": "6e53b4800f9bfc685115634c26222d01"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\app\\api\\devices\\route.ts": {
+    "mtime": 1777431569.073911,
+    "hash": "fe59d7e359c17b953b8c1b097985d69e"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\app\\api\\devices\\assistant\\route.ts": {
+    "mtime": 1779078765.8400192,
+    "hash": "50bcf840bdecd7f35ae2ef05c0a9946b"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\app\\api\\devices\\sync\\route.ts": {
+    "mtime": 1779159633.099077,
+    "hash": "5eb0a616eefda297798c60b1556a0197"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\app\\api\\feishu\\bot\\route.ts": {
+    "mtime": 1779086337.9593225,
+    "hash": "ae2153a01b07a48825406c34547cdaf0"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\app\\api\\import-linkage\\route.ts": {
+    "mtime": 1777431648.8618817,
+    "hash": "a7e89319ed0514d2d025fd95a2b8634f"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\app\\api\\knowledge\\route.ts": {
+    "mtime": 1779078256.028168,
+    "hash": "ca2ce2d466b85a92c8121aaa4c82abf9"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\app\\api\\knowledge\\assistant\\route.ts": {
+    "mtime": 1779078859.0487685,
+    "hash": "aa8893ba32837896512ad4fbd9d79376"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\app\\api\\knowledge\\domain-search\\route.ts": {
+    "mtime": 1778732438.5087261,
+    "hash": "dd1d9e1fcefe98b15a962b9f882a784a"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\app\\api\\knowledge\\search\\route.ts": {
+    "mtime": 1778732388.185194,
+    "hash": "c533f001a1dde280f69665b7faccea71"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\app\\api\\knowledge\\sync\\route.ts": {
+    "mtime": 1779159652.924763,
+    "hash": "f2572078dc353910505ce773c75dc388"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\app\\api\\linkage-status\\route.ts": {
+    "mtime": 1777445668.1605053,
+    "hash": "c50dcff7e78ddc3b7b6db9487ba221e3"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\app\\api\\linkage-templates\\route.ts": {
+    "mtime": 1777431628.0601482,
+    "hash": "f8061625b5622bf40f57c8fa1e385c4f"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\app\\api\\mcp\\call\\route.ts": {
+    "mtime": 1778826566.3988578,
+    "hash": "402db6de476b72a1ad1572e7f215129d"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\app\\api\\mcp\\resources\\route.ts": {
+    "mtime": 1777088267.3406465,
+    "hash": "96bd18322ae391436b458f6f6bb4b457"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\app\\api\\mcp\\tools\\route.ts": {
+    "mtime": 1778641416.1709533,
+    "hash": "77948a5703407d3caa2d72dcb9e0286c"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\app\\api\\mdns\\route.ts": {
+    "mtime": 1777446702.8230817,
+    "hash": "93b91fb0028969dd6e174b84191fd0b3"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\app\\api\\ndi\\route.ts": {
+    "mtime": 1777447020.6648076,
+    "hash": "a5d16df56c1622c8501a020c03e5adf2"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\app\\api\\ping\\route.ts": {
+    "mtime": 1777446513.6404383,
+    "hash": "fca9fe4268d7e62321d5206321ef8d2b"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\app\\api\\projects\\route.ts": {
+    "mtime": 1777088267.3416467,
+    "hash": "a8cc626431ef754e353839f9124be952"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\app\\api\\projects\\[id]\\data\\route.ts": {
+    "mtime": 1777088267.3416467,
+    "hash": "d2c52f516fecb1b48a49d24f2dedc3bc"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\app\\api\\qsys\\route.ts": {
+    "mtime": 1777447112.047153,
+    "hash": "a9a65a8fb3e12ab257c6ced8c8684088"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\app\\api\\templates\\route.ts": {
+    "mtime": 1777088267.3426466,
+    "hash": "3a5b1f143bf822ff44920a4a07e073ae"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\app\\api\\zones\\route.ts": {
+    "mtime": 1777088267.3436465,
+    "hash": "0dd8f9c43ee8702c1a48339d9612b404"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\app\\devices\\page.tsx": {
+    "mtime": 1779078188.9706528,
+    "hash": "2f8ccb779375982b6c665c94c188c66c"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\app\\knowledge\\page.tsx": {
+    "mtime": 1779155990.9412653,
+    "hash": "f31274d52920a791971fe5b508439cf4"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\app\\linkage\\page.tsx": {
+    "mtime": 1778728564.6803713,
+    "hash": "a506b95d6332595df8048eae2d5056f4"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\app\\starlinkage\\page.tsx": {
+    "mtime": 1777446254.4542942,
+    "hash": "0ffdf391d1aa647fb7dd1c403b09904c"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\components\\monitor\\starfield-background.tsx": {
+    "mtime": 1777088267.3536468,
+    "hash": "6397cbd7038d89e4475e15a5f19c7781"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\components\\pikachu\\index.ts": {
+    "mtime": 1777088267.3556466,
+    "hash": "eb7c343b395d4144832b86189617427f"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\components\\pikachu\\PikachuProvider.tsx": {
+    "mtime": 1777088267.3546467,
+    "hash": "b928913d37088c93909cb5216625d5ca"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\components\\pikachu\\PixelPikachu.tsx": {
+    "mtime": 1777088267.3546467,
+    "hash": "0557321d330b95498e02fedffb4cc198"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\components\\ui\\alert-dialog.tsx": {
+    "mtime": 1777088267.3566468,
+    "hash": "14214dfc13d94cc5a6965f41cd436ad7"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\components\\ui\\avatar.tsx": {
+    "mtime": 1777088267.3566468,
+    "hash": "c0136d9a1c07129863348811dcc037e0"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\components\\ui\\badge.tsx": {
+    "mtime": 1777088267.3566468,
+    "hash": "8510911fff59be294d64dbfc67f5c710"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\components\\ui\\button.tsx": {
+    "mtime": 1777088267.3566468,
+    "hash": "9f201a39c9b8ea79c044d19ed0c301a2"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\components\\ui\\card.tsx": {
+    "mtime": 1777088267.3576467,
+    "hash": "5f465338c9c83716fd67bba76b9852d4"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\components\\ui\\checkbox.tsx": {
+    "mtime": 1777088267.3576467,
+    "hash": "8ab728d8b37af0d62855c63521e6aa5e"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\components\\ui\\dialog.tsx": {
+    "mtime": 1777088267.3586466,
+    "hash": "606b0f320dc1bf13b169848e2e5e7d2d"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\components\\ui\\dropdown-menu.tsx": {
+    "mtime": 1777088267.3586466,
+    "hash": "1e40cdafcd55d6fa95354cbac144411e"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\components\\ui\\input.tsx": {
+    "mtime": 1777088267.3596468,
+    "hash": "a2dd3bbf8b6deaa4d11a5c6f6f125bb5"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\components\\ui\\interface-icons.tsx": {
+    "mtime": 1777088267.3596468,
+    "hash": "a2764d84cd937b528975b4f4b547fb77"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\components\\ui\\label.tsx": {
+    "mtime": 1777088267.3606467,
+    "hash": "e7e0c4ad98f3485ecd3c0ca516d0a8bf"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\components\\ui\\popover.tsx": {
+    "mtime": 1777088267.3606467,
+    "hash": "e64364e1ac2b58478e92d4a9648b5a10"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\components\\ui\\progress.tsx": {
+    "mtime": 1777088267.3606467,
+    "hash": "ca99607c05ca0555bcb95eff552e64dc"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\components\\ui\\radio-group.tsx": {
+    "mtime": 1777088267.3616467,
+    "hash": "017a01d9f4021d142d6df7d5df502ac5"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\components\\ui\\resizable-panels.tsx": {
+    "mtime": 1778730679.0012255,
+    "hash": "0a8d7c708a86ce1003adeae3dfac0390"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\components\\ui\\scroll-area.tsx": {
+    "mtime": 1777088267.3626468,
+    "hash": "8bf02de15eee0da6e5942ea2ff1c64c3"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\components\\ui\\select.tsx": {
+    "mtime": 1777088267.3626468,
+    "hash": "1ec8c281acb216431b2d2f9bd58dc3d6"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\components\\ui\\separator.tsx": {
+    "mtime": 1777088267.3626468,
+    "hash": "31309c8fad1e9a91db2a4bdfb4988b45"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\components\\ui\\switch.tsx": {
+    "mtime": 1777088267.3636467,
+    "hash": "4c97d0833cc1f563ff893749a9a94154"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\components\\ui\\tabs.tsx": {
+    "mtime": 1777088267.3636467,
+    "hash": "3db2474e4c66b1e544bb514bf1024612"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\components\\ui\\textarea.tsx": {
+    "mtime": 1777088267.3636467,
+    "hash": "4b19b799991946dd572f7e67b0774edd"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\components\\ui\\tooltip.tsx": {
+    "mtime": 1777088267.3646467,
+    "hash": "2a6df8ebe41db9322d22f417643f38ea"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\components\\ui\\zone-interface-legend.tsx": {
+    "mtime": 1777088267.3656468,
+    "hash": "b453e84e5d3a1af131bc74c32702a82f"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\lib\\dante-utils.ts": {
+    "mtime": 1778812168.0123165,
+    "hash": "fabca094d785fcce5f280268e71e0b9a"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\lib\\feishu-device.ts": {
+    "mtime": 1779078993.1465905,
+    "hash": "6a39719a406d5291792467dbe12a49e9"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\lib\\feishu-knowledge.ts": {
+    "mtime": 1779079238.6081154,
+    "hash": "1319327ce0c14db0277fa8afab11e92b"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\lib\\mdns-utils.ts": {
+    "mtime": 1777446686.047202,
+    "hash": "d683c816d9cd5f8c0e8d50fbe1dd19f0"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\lib\\ndi-utils.ts": {
+    "mtime": 1778812309.1673853,
+    "hash": "981d1a4329b2790db797799ced0c7615"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\lib\\parse-ai-content.ts": {
+    "mtime": 1777088267.374647,
+    "hash": "ab7fd82547b0db745b500102401c4e2b"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\lib\\ping-utils.ts": {
+    "mtime": 1778812600.8478293,
+    "hash": "88d7aef04800353d306b10a59b390abf"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\lib\\project-data.ts": {
+    "mtime": 1777088267.3756468,
+    "hash": "2e2fc3895d75564274af6345b4d3e532"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\lib\\qsys-utils.ts": {
+    "mtime": 1778812774.2334805,
+    "hash": "0ae055392b299f45a89fc4949e075c04"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\lib\\utils.ts": {
+    "mtime": 1777088267.3756468,
+    "hash": "5a6fd53fdcf2be529e9cc0b718fde352"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\lib\\knowledge\\adapter.ts": {
+    "mtime": 1778732344.8434443,
+    "hash": "9963e7655e8e8ea496119f3b97ace936"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\lib\\knowledge\\chroma-strategy.ts": {
+    "mtime": 1778207470.1684735,
+    "hash": "06e649f7d2f881e188882006fb4dd16b"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\lib\\knowledge\\feishu-sync.ts": {
+    "mtime": 1778826174.0084257,
+    "hash": "1a02414aa31da28e7904e24a3df3faba"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\lib\\knowledge\\index.ts": {
+    "mtime": 1778732355.2914078,
+    "hash": "e67309eef4fcbee8540ed9ef78fe92da"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\lib\\knowledge\\types.ts": {
+    "mtime": 1778728090.6908004,
+    "hash": "5a9492c75257984dbbfda4b7c9d2569a"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\lib\\llm\\chat-context.ts": {
+    "mtime": 1778826320.24562,
+    "hash": "c15733bd561fe1df1cfe7110a3c74eab"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\lib\\llm\\deepseek-strategy.ts": {
+    "mtime": 1778826399.4544966,
+    "hash": "4444a5137eb08356fedd81a008aca3c5"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\lib\\llm\\hermes-strategy.ts": {
+    "mtime": 1778812234.9814336,
+    "hash": "d196bc3ff96def86122e12d3740c9534"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\lib\\llm\\index.ts": {
+    "mtime": 1778727656.1745765,
+    "hash": "efeccf19672faa0506dc652772d304aa"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\lib\\llm\\llm-adapter.ts": {
+    "mtime": 1778727751.1522489,
+    "hash": "1f5f8ffbb8b9ec6b1266b740580bc8da"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\lib\\llm\\mcp-tools.ts": {
+    "mtime": 1778826200.4762883,
+    "hash": "d82fb4bf9ce814be12fa50a44f797073"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\lib\\llm\\tool-executor.ts": {
+    "mtime": 1778826857.0920823,
+    "hash": "b2d334f96d8c7f211eb14fc575b753f3"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\lib\\llm\\types.ts": {
+    "mtime": 1778826353.4337666,
+    "hash": "14ac626d6eff91034ed8958af1ac0554"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\lib\\mcp\\client.ts": {
+    "mtime": 1777088267.371647,
+    "hash": "7c0ad09e522de6ffb01d56edc78ee53d"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\lib\\mcp\\config.ts": {
+    "mtime": 1777088267.3726468,
+    "hash": "ef8687becb1257f29798f533542f6d0d"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\lib\\mcp\\index.ts": {
+    "mtime": 1777088267.3736467,
+    "hash": "7117fe9bf487751d5d6035bd19da0a95"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\lib\\mcp\\types.ts": {
+    "mtime": 1777088267.3736467,
+    "hash": "5fc8140b22e3f8d1de163e2f64fcc32f"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\lib\\prompt\\index.ts": {
+    "mtime": 1778664600.6291535,
+    "hash": "9b259ca629af1277ced7753a43906d3b"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\types\\isx-rt.d.ts": {
+    "mtime": 1777088267.3786469,
+    "hash": "7caf58d78539dee7fef4d47741733714"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\src\\types\\isx-rt\\runtime.d.ts": {
+    "mtime": 1777088267.3786469,
+    "hash": "95ad67154b88d5a6508e55310d8d2a3a"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\README.md": {
+    "mtime": 1777088267.271646,
+    "hash": "22c35a0d1a246f2c1f744131bbf445ed"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\\u9879\u76ee\u603b\u89c8\u4e0e\u5b8c\u6574\u6587\u6863.md": {
+    "mtime": 1778123605.9930005,
+    "hash": "95d86154776fde733c560ec2a908eee9"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\assets\\bailianfu-project-handbook(1).md": {
+    "mtime": 1777443550.1017132,
+    "hash": "6643af55b77d45e17dfd01b3eca13c9b"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\assets\\bailianfu-project-handbook-report.md": {
+    "mtime": 1777444008.8674312,
+    "hash": "37e1967088b78b0fbfebbc415c3acff6"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\assets\\bailianfu-task-list.md": {
+    "mtime": 1777431383.3052921,
+    "hash": "29fc99d94174e2ba653c7d79c915dea6"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\deepagent\\requirements.txt": {
+    "mtime": 1777088267.2866461,
+    "hash": "eb4ef6ddaf87c66570c60d95404fdb4c"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\docs\\\u2b50API\u63a8\u9001\u64cd\u4f5c\u6307\u5357.md": {
+    "mtime": 1777088267.3146462,
+    "hash": "6fdb4c8cd3fd8ff10baabd7bebb6237a"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\docs\\\u6574\u4f53\u67b6\u6784\u65b9\u6848.md": {
+    "mtime": 1778147047.4193518,
+    "hash": "ca7beb72257ba927125f48871abc65ac"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\docs\\\u6e38\u620f\u6a21\u5757\u8bbe\u8ba1.md": {
+    "mtime": 1777088267.3146462,
+    "hash": "78a7e118ccfac90415e1f58368aa304b"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\docs\\superpowers\\specs\\2026-05-14-feishu-device-mcp-design.md": {
+    "mtime": 1778754990.2660766,
+    "hash": "a6760beb44fb610ffd6f1f715d3f00d3"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\docs\\superpowers\\specs\\2026-05-14-simplified-chat-design.md": {
+    "mtime": 1778731796.9117157,
+    "hash": "a91fe7ee73c3449aa17e252c29acf1f1"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\mcp-server\\README.md": {
+    "mtime": 1777088267.3176463,
+    "hash": "37808c209e88cb78641ac96204dfc864"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\assets\\3ce8b4c0-009e-4f75-8f5b-810b09853468.png": {
+    "mtime": 1777088267.274646,
+    "hash": "3271cf2ba32364130b6c1c591ca9fecc"
+  },
+  "D:\\AI\\\u6d4b\u8bd5deepagent\\projects\\assets\\image.png": {
+    "mtime": 1777088267.277646,
+    "hash": "4d6d0f589b61626a9e41cd321eb4d8d8"
+  }
+}

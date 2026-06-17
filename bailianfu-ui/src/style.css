@@ -1,0 +1,117 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+    --card: 217.2 91.2% 12%;
+    --card-foreground: 210 40% 98%;
+    --primary: 217.2 91.2% 59.8%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+    --border: 217.2 32.6% 25%;
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* 按钮触感效果 */
+@layer components {
+  .btn-press {
+    @apply transition-all duration-150 cursor-pointer;
+  }
+  
+  .btn-press:active {
+    transform: scale(0.97);
+    filter: brightness(0.9);
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.3);
+  }
+}
+
+/* Vue Flow 自定义样式 */
+.vue-flow__node {
+  border-radius: 8px !important;
+}
+
+.vue-flow__edge-path {
+  stroke-width: 2;
+}
+
+/* Handle连接点样式 - 确保可见 */
+.vue-flow__handle {
+  width: 12px !important;
+  height: 12px !important;
+  background: #3b82f6 !important;
+  border: 2px solid #fff !important;
+  border-radius: 50% !important;
+}
+
+.vue-flow__handle:hover {
+  background: #60a5fa !important;
+  transform: scale(1.2);
+}
+
+.vue-flow__handle-top {
+  top: -6px !important;
+}
+
+.vue-flow__handle-bottom {
+  bottom: -6px !important;
+}
+
+.vue-flow__handle-left {
+  left: -6px !important;
+}
+
+.vue-flow__handle-right {
+  right: -6px !important;
+}
+
+/* 连接线样式 */
+.vue-flow__edge.animated path {
+  stroke-dasharray: 5;
+  animation: dashdraw 0.5s linear infinite;
+}
+
+@keyframes dashdraw {
+  from {
+    stroke-dashoffset: 10;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* 滚动条样式 */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}

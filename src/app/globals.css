@@ -1,0 +1,197 @@
+@import "tailwindcss";
+/* 科技风主题 - 深色模式 + 发光效果 */
+@layer base {
+ :root {
+ /* 深色科技风背景 */
+ --background: 220 30% 8%;
+ --foreground: 210 40% 98%;
+ /* 科技蓝绿色卡片 */
+ --card: 220 30% 12%;
+ --card-foreground: 210 40% 98%;
+ --popover: 220 30% 12%;
+ --popover-foreground: 210 40% 98%;
+ /* 亮青色/科技绿主色 */
+ --primary: 180 100% 50%;
+ --primary-foreground: 220 30% 8%;
+ --secondary: 220 30% 15%;
+ --secondary-foreground: 210 40% 98%;
+ --muted: 220 30% 15%;
+ --muted-foreground: 215 20% 65%;
+ --accent: 220 30% 18%;
+ --accent-foreground: 210 40% 98%;
+ --destructive: 0 70% 50%;
+ --destructive-foreground: 210 40% 98%;
+ --border: 220 30% 20%;
+ --input: 220 30% 20%;
+ --ring: 180 100% 50%;
+ --radius: 0.5rem;
+ --chart-1: 180 100% 50%;
+ --chart-2: 160 60% 45%;
+ --chart-3: 30 80% 55%;
+ --chart-4: 280 65% 60%;
+ --chart-5: 340 75% 55%;
+ color-scheme: dark;
+ }
+}
+.dark {
+ /* 保持一致的深色科技风 */
+ --background: 220 30% 8%;
+ --foreground: 210 40% 98%;
+ --card: 220 30% 12%;
+ --card-foreground: 210 40% 98%;
+ --popover: 220 30% 12%;
+ --popover-foreground: 210 40% 98%;
+ --primary: 180 100% 50%;
+ --primary-foreground: 220 30% 8%;
+ --secondary: 220 30% 15%;
+ --secondary-foreground: 210 40% 98%;
+ --muted: 220 30% 15%;
+ --muted-foreground: 215 20% 65%;
+ --accent: 220 30% 18%;
+ --accent-foreground: 210 40% 98%;
+ --destructive: 0 70% 50%;
+ --destructive-foreground: 210 40% 98%;
+ --border: 220 30% 20%;
+ --input: 220 30% 20%;
+ --ring: 180 100% 50%;
+ color-scheme: dark;
+}
+@layer base {
+ * {
+ border-color: hsl(var(--border));
+ }
+ body {
+ background-color: hsl(var(--background));
+ color: hsl(var(--foreground));
+ background-image:
+ radial-gradient(circle at 1px 1px, hsl(180 100% 50% / 0.05) 1px, transparent 0),
+ radial-gradient(circle at 1px 1px, hsl(220 30% 20% / 0.3) 1px, transparent 0);
+ background-size: 50px 50px, 20px 20px;
+ }
+ /* 深色表单元素 */
+ input,
+ textarea,
+ select {
+ background-color: hsl(var(--input));
+ color: hsl(var(--foreground));
+ border-color: hsl(var(--border));
+ }
+ input::placeholder,
+ textarea::placeholder {
+ color: hsl(var(--muted-foreground));
+ }
+ /* ScrollArea */
+ [data-slot="scroll-area-viewport"] {
+ background: transparent;
+ }
+ /* Tabs */
+ [data-slot="tabs-list"] {
+ background-color: hsl(var(--secondary));
+ border-bottom-color: hsl(var(--border));
+ }
+ [data-slot="tabs-trigger"] {
+ color: hsl(var(--muted-foreground));
+ }
+ [data-slot="tabs-trigger"][data-state="active"] {
+ background-color: hsl(var(--primary));
+ color: hsl(var(--primary-foreground));
+ }
+ /* Separator */
+ [data-slot="separator"] {
+ background-color: hsl(var(--border));
+ }
+}
+/* ====== 动画 ====== */
+@keyframes glow-pulse {
+ 0%, 100% {
+ box-shadow: 0 0 5px hsl(180 100% 50% / 0.3),
+ 0 0 10px hsl(180 100% 50% / 0.2),
+ 0 0 20px hsl(180 100% 50% / 0.1);
+ }
+ 50% {
+ box-shadow: 0 0 10px hsl(180 100% 50% / 0.5),
+ 0 0 20px hsl(180 100% 50% / 0.3),
+ 0 0 40px hsl(180 100% 50% / 0.2);
+ }
+}
+@keyframes warning-flash {
+ 0%, 100% { background-color: hsl(0 70% 50% / 0.1); }
+ 50% { background-color: hsl(0 70% 50% / 0.3); }
+}
+.tech-card {
+ animation: glow-pulse 3s ease-in-out infinite;
+ border: 1px solid hsl(180 100% 50% / 0.2);
+ background: linear-gradient(135deg, hsl(220 30% 12%), hsl(220 30% 16%));
+}
+.warning-card {
+ animation: warning-flash 1.5s ease-in-out infinite;
+ border: 1px solid hsl(0 70% 50% / 0.5);
+}
+.grid-layout {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+ gap: 1.5rem;
+}
+/* ====== 下拉菜单 / Popover 栈顺序（不加 fixed，改用栈上下文） ====== */
+/* Radix 下拉菜单使用 portal，正常情况下由 Radix 自己管理 z-index */
+/* 如果下拉菜单被 Dialog 遮挡，给 Dialog 里的 trigger 加 relative + higher z-index */
+/* 或者在 Dialog 打开时用 CSS 调整菜单顺序： */
+/* Dialog 内下拉菜单处理（只在 Dialog 场景下必要） */
+[data-slot="dialog-content"] [data-slot="select-content"],
+[data-slot="dialog-content"] [data-slot="popover-content"] {
+ /* Dialog 有自己的叠加层，下拉菜单用 Dialog 的层叠上下文自然浮出 */
+ /* 不强制 fixed，避免定位错乱 */
+}
+/* ====== 组件修复 ====== */
+/* Switch 修复 - 恢复可见边框 */
+[data-slot="switch"] {
+ border-color: hsl(var(--border));
+ background-color: hsl(var(--input));
+ opacity: 1;
+}
+[data-slot="switch"][data-state="checked"] {
+ background-color: hsl(var(--primary));
+}
+/* Badge */
+[data-slot="badge"] {
+ background-color: hsl(var(--accent));
+ color: hsl(var(--foreground));
+ border-color: hsl(var(--border));
+}
+/* ====== 对话框透明修复（仅此一处） ====== */
+[data-slot="dialog-content"] {
+ background-color: hsl(var(--background));
+}
+
+/* ====== 修复：限制网格背景仅用于深色区域 ====== */
+/* body 背景只在左侧栏继承，内容区自己覆盖 */
+body {
+  background-color: hsl(var(--background));
+  /* 网格纹理保持深色科技风，但内容页要显式覆盖 */
+}
+
+/* 右侧内容页强制纯色背景，去掉body网格泄漏 */
+main,
+[data-slot="card"],
+.card {
+  background-color: hsl(var(--card)) !important;
+  background-image: none !important;
+}
+
+/* ====== 修复：内容区按钮对比度 ====== */
+/* 内容区按钮背景加深，防止白字看不清 */
+main button:not([data-slot="switch"]),
+section button {
+  background-color: hsl(var(--primary)) !important;
+  color: hsl(var(--primary-foreground)) !important;
+  border-color: hsl(var(--border)) !important;
+  opacity: 1 !important;
+}
+
+/* 内容区输入框和卡片边框也要加深 */
+main input,
+main textarea,
+main [class*="rounded"] {
+  background-color: hsl(var(--input)) !important;
+  border-color: hsl(var(--border)) !important;
+}
